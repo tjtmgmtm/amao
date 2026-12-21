@@ -1,0 +1,380 @@
+scope	key	item	value	speech	monologue	example_speech	example_monologue	speech_lid	monologue_lid	example_speech_lid	example_monologue_lid
+file	有村麻央1〜37全分岐.docx	一人称	ボク	286	13	265	0	AFF-l00021	AFF-l00049	AFF-l00021	
+file	有村麻央1〜37全分岐.docx	自己関連候補	自分	17	3	17	0	AFF-l00290	AFF-l00633	AFF-l00290	
+file	有村麻央1〜37全分岐.docx	自己関連候補	有村麻央	8	0	6	0	AFF-l00813		AFF-l01338	
+file	有村麻央1〜37全分岐.docx	自己関連候補	麻央	3	0	3	0	AFF-l00800		AFF-l00800	
+file	有村麻央1〜37全分岐.docx	自己関連候補	麻央さん	1	0	0	0	AFF-l01148			
+file	有村麻央プロデュースコミュ定期公演『初』-全分岐.docx	一人称	ボク	92	0	90	0	PRD-l00012		PRD-l00012	
+file	有村麻央プロデュースコミュ定期公演『初』-全分岐.docx	自己関連候補	自分	4	0	4	0	PRD-l00087		PRD-l00087	
+file	有村麻央プロデュースコミュNEXT IDOL AUDITION.docx	一人称	ボク	9	0	9	0	PRD-l00938		PRD-l00938	
+file	有村麻央プロデュースコミュNEXT IDOL AUDITION.docx	自己関連候補	自分	1	0	1	0	PRD-l01113		PRD-l01113	
+file	有村麻央プロデュースコミュHatsuboshi IDOL FESTIVAL.docx	一人称	ボク	6	0	6	0	PRD-l01145		PRD-l01145	
+file	有村麻央プロデュースコミュHatsuboshi IDOL FESTIVAL.docx	自己関連候補	麻央	1	0	1	0	PRD-l01180		PRD-l01180	
+file	有村麻央授業-全分岐.docx	一人称	ボク	6	4	6	0	PRD-l01227	PRD-l01293	PRD-l01227	
+file	有村麻央おでかけ-全分岐.docx	一人称	ボク	20	0	19	0	PRD-l01454		PRD-l01454	
+file	有村麻央おでかけ-全分岐.docx	自己関連候補	自分	3	0	3	0	PRD-l01505		PRD-l01505	
+file	有村麻央おでかけ-全分岐.docx	自己関連候補	我ながら	1	0	1	0	PRD-l01689		PRD-l01689	
+file	有村麻央営業-全分岐.docx	一人称	ボク	40	0	20	0	PRD-l01937		PRD-l01937	
+file	有村麻央営業-全分岐.docx	自己関連候補	自分	4	0	1	0	PRD-l02129		PRD-l02312	
+file	有村麻央その他.docx	一人称	ボク	1	0	1	0	PRD-l02464		PRD-l02464	
+file	有村麻央サポートコミュ.docx	一人称	ボク	119	2	112	0	SUP-l00013	SUP-l00711	SUP-l00013	
+file	有村麻央サポートコミュ.docx	一人称	俺	1	0	0	0	SUP-l00846			
+file	有村麻央サポートコミュ.docx	自己関連候補	自分	5	0	5	0	SUP-l00484		SUP-l00484	
+file	有村麻央サポートコミュ.docx	自己関連候補	有村麻央	1	0	1	0	SUP-l00954		SUP-l00954	
+file	有村麻央Pアイドルコミュ.docx	一人称	ボク	157	2	133	0	PID-l00005	PID-l00843	PID-l00005	
+file	有村麻央Pアイドルコミュ.docx	一人称	わたし	1	0	0	0	PID-l00819			
+file	有村麻央Pアイドルコミュ.docx	自己関連候補	自分	6	0	4	0	PID-l00032		PID-l00055	
+file	有村麻央Pアイドルコミュ.docx	自己関連候補	有村麻央	4	0	2	0	PID-l00251		PID-l00251	
+file	有村麻央Pアイドルコミュ.docx	自己関連候補	悪村麻央	1	0	1	0	PID-l01244		PID-l01244	
+file	有村麻央Pアイドルコミュ.docx	自己関連候補	有村麻央様	1	0	0	0	PID-l00323			
+file	有村麻央Pアイドルコミュ.docx	自己関連候補	麻央ちゃん	1	0	0	0	PID-l00317			
+file	有村麻央Pアイドルコミュ.docx	自己関連候補	麻央ちゃん先輩	1	0	1	0	PID-l00620		PID-l00620	
+file	有村麻央イベントコミュ.docx	一人称	ボク	120	10	96	0	EVT-l00046	EVT-l00999	EVT-l00046	
+file	有村麻央イベントコミュ.docx	自己関連候補	自分	4	0	4	0	EVT-l00105		EVT-l00105	
+file	有村麻央イベントコミュ.docx	自己関連候補	有村麻央	1	0	0	0	EVT-l00768			
+file	初星コミュ-全分岐.docx	一人称	ボク	1	0	1	0	MAIN-l01873		MAIN-l01873	
+prefix	AFF	一人称	ボク	286	13	265	0	AFF-l00021	AFF-l00049	AFF-l00021	
+prefix	AFF	自己関連候補	自分	17	3	17	0	AFF-l00290	AFF-l00633	AFF-l00290	
+prefix	AFF	自己関連候補	有村麻央	8	0	6	0	AFF-l00813		AFF-l01338	
+prefix	AFF	自己関連候補	麻央	3	0	3	0	AFF-l00800		AFF-l00800	
+prefix	AFF	自己関連候補	麻央さん	1	0	0	0	AFF-l01148			
+prefix	PRD	一人称	ボク	174	4	151	0	PRD-l00012	PRD-l01293	PRD-l00012	
+prefix	PRD	自己関連候補	自分	12	0	9	0	PRD-l00087		PRD-l00087	
+prefix	PRD	自己関連候補	我ながら	1	0	1	0	PRD-l01689		PRD-l01689	
+prefix	PRD	自己関連候補	麻央	1	0	1	0	PRD-l01180		PRD-l01180	
+prefix	SUP	一人称	ボク	119	2	112	0	SUP-l00013	SUP-l00711	SUP-l00013	
+prefix	SUP	一人称	俺	1	0	0	0	SUP-l00846			
+prefix	SUP	自己関連候補	自分	5	0	5	0	SUP-l00484		SUP-l00484	
+prefix	SUP	自己関連候補	有村麻央	1	0	1	0	SUP-l00954		SUP-l00954	
+prefix	PID	一人称	ボク	157	2	133	0	PID-l00005	PID-l00843	PID-l00005	
+prefix	PID	一人称	わたし	1	0	0	0	PID-l00819			
+prefix	PID	自己関連候補	自分	6	0	4	0	PID-l00032		PID-l00055	
+prefix	PID	自己関連候補	有村麻央	4	0	2	0	PID-l00251		PID-l00251	
+prefix	PID	自己関連候補	悪村麻央	1	0	1	0	PID-l01244		PID-l01244	
+prefix	PID	自己関連候補	有村麻央様	1	0	0	0	PID-l00323			
+prefix	PID	自己関連候補	麻央ちゃん	1	0	0	0	PID-l00317			
+prefix	PID	自己関連候補	麻央ちゃん先輩	1	0	1	0	PID-l00620		PID-l00620	
+prefix	EVT	一人称	ボク	120	10	96	0	EVT-l00046	EVT-l00999	EVT-l00046	
+prefix	EVT	自己関連候補	自分	4	0	4	0	EVT-l00105		EVT-l00105	
+prefix	EVT	自己関連候補	有村麻央	1	0	0	0	EVT-l00768			
+prefix	MAIN	一人称	ボク	1	0	1	0	MAIN-l01873		MAIN-l01873	
+uid	AFF-01	一人称	ボク	8	4	8	0	AFF-l00021	AFF-l00049	AFF-l00021	
+uid	AFF-02	一人称	ボク	5	0	1	0	AFF-l00072		AFF-l00072	
+uid	AFF-03	一人称	ボク	16	0	16	0	AFF-l00157		AFF-l00157	
+uid	AFF-04	一人称	ボク	10	0	10	0	AFF-l00231		AFF-l00231	
+uid	AFF-05	一人称	ボク	2	0	2	0	AFF-l00302		AFF-l00302	
+uid	AFF-05	自己関連候補	自分	2	0	2	0	AFF-l00290		AFF-l00290	
+uid	AFF-06	一人称	ボク	4	0	4	0	AFF-l00362		AFF-l00362	
+uid	AFF-06	自己関連候補	自分	1	0	1	0	AFF-l00405		AFF-l00405	
+uid	AFF-07	一人称	ボク	12	0	10	0	AFF-l00421		AFF-l00421	
+uid	AFF-07	自己関連候補	自分	2	0	2	0	AFF-l00422		AFF-l00422	
+uid	AFF-08	一人称	ボク	13	0	12	0	AFF-l00504		AFF-l00504	
+uid	AFF-08	自己関連候補	自分	4	0	4	0	AFF-l00506		AFF-l00506	
+uid	AFF-09	一人称	ボク	13	3	13	0	AFF-l00593	AFF-l00636	AFF-l00593	
+uid	AFF-09	自己関連候補	自分	1	2	1	0	AFF-l00599	AFF-l00633	AFF-l00599	
+uid	AFF-10	一人称	ボク	11	0	11	0	AFF-l00667		AFF-l00667	
+uid	AFF-10	自己関連候補	自分	1	0	1	0	AFF-l00718		AFF-l00718	
+uid	AFF-10.5	一人称	ボク	5	0	5	0	AFF-l00738		AFF-l00738	
+uid	AFF-11	一人称	ボク	3	0	3	0	AFF-l00771		AFF-l00771	
+uid	AFF-11	自己関連候補	麻央	1	0	1	0	AFF-l00800		AFF-l00800	
+uid	AFF-12	一人称	ボク	12	0	12	0	AFF-l00829		AFF-l00829	
+uid	AFF-12	自己関連候補	有村麻央	1	0	0	0	AFF-l00813			
+uid	AFF-12	自己関連候補	麻央	1	0	1	0	AFF-l00833		AFF-l00833	
+uid	AFF-13	一人称	ボク	11	0	11	0	AFF-l00938		AFF-l00938	
+uid	AFF-14	一人称	ボク	14	0	14	0	AFF-l01031		AFF-l01031	
+uid	AFF-15	一人称	ボク	15	0	15	0	AFF-l01133		AFF-l01133	
+uid	AFF-15	自己関連候補	自分	2	0	2	0	AFF-l01174		AFF-l01174	
+uid	AFF-15	自己関連候補	麻央さん	1	0	0	0	AFF-l01148			
+uid	AFF-16	一人称	ボク	5	0	5	0	AFF-l01206		AFF-l01206	
+uid	AFF-17	一人称	ボク	5	0	5	0	AFF-l01252		AFF-l01252	
+uid	AFF-18	一人称	ボク	4	0	4	0	AFF-l01308		AFF-l01308	
+uid	AFF-18	自己関連候補	有村麻央	1	0	1	0	AFF-l01338		AFF-l01338	
+uid	AFF-19	一人称	ボク	2	0	2	0	AFF-l01437		AFF-l01437	
+uid	AFF-20	一人称	ボク	11	0	11	0	AFF-l01452		AFF-l01452	
+uid	AFF-20	自己関連候補	自分	2	0	2	0	AFF-l01466		AFF-l01466	
+uid	AFF-21	一人称	ボク	7	0	7	0	AFF-l01523		AFF-l01523	
+uid	AFF-21	自己関連候補	自分	0	1	0	0		AFF-l01528		
+uid	AFF-22	一人称	ボク	5	0	4	0	AFF-l01628		AFF-l01628	
+uid	AFF-23	一人称	ボク	8	1	6	0	AFF-l01729	AFF-l01698	AFF-l01729	
+uid	AFF-23	自己関連候補	自分	1	0	1	0	AFF-l01780		AFF-l01780	
+uid	AFF-24	一人称	ボク	2	0	2	0	AFF-l01856		AFF-l01856	
+uid	AFF-25	一人称	ボク	15	1	15	0	AFF-l01912	AFF-l01906	AFF-l01912	
+uid	AFF-25	自己関連候補	有村麻央	2	0	2	0	AFF-l01917		AFF-l01917	
+uid	AFF-26	一人称	ボク	6	0	6	0	AFF-l01960		AFF-l01960	
+uid	AFF-27	一人称	ボク	7	0	5	0	AFF-l02029		AFF-l02029	
+uid	AFF-27	自己関連候補	麻央	1	0	1	0	AFF-l02116		AFF-l02116	
+uid	AFF-28	一人称	ボク	5	0	5	0	AFF-l02154		AFF-l02154	
+uid	AFF-29	一人称	ボク	5	0	5	0	AFF-l02219		AFF-l02219	
+uid	AFF-30	一人称	ボク	6	0	6	0	AFF-l02349		AFF-l02349	
+uid	AFF-30	自己関連候補	有村麻央	1	0	1	0	AFF-l02368		AFF-l02368	
+uid	AFF-30	自己関連候補	自分	1	0	1	0	AFF-l02367		AFF-l02367	
+uid	AFF-31	一人称	ボク	2	0	1	0	AFF-l02393		AFF-l02393	
+uid	AFF-32	一人称	ボク	2	0	2	0	AFF-l02500		AFF-l02500	
+uid	AFF-33	一人称	ボク	15	0	13	0	AFF-l02538		AFF-l02538	
+uid	AFF-33	自己関連候補	有村麻央	1	0	1	0	AFF-l02600		AFF-l02600	
+uid	AFF-34	一人称	ボク	6	0	5	0	AFF-l02623		AFF-l02630	
+uid	AFF-35	一人称	ボク	4	3	2	0	AFF-l02684	AFF-l02734	AFF-l02684	
+uid	AFF-36	一人称	ボク	3	0	0	0	AFF-l02773			
+uid	AFF-36	自己関連候補	有村麻央	1	0	0	0	AFF-l02770			
+uid	AFF-37	一人称	ボク	7	1	7	0	AFF-l02799	AFF-l02850	AFF-l02799	
+uid	AFF-37	自己関連候補	有村麻央	1	0	1	0	AFF-l02809		AFF-l02809	
+uid	PRD-002	一人称	ボク	1	0	1	0	PRD-l00012		PRD-l00012	
+uid	PRD-003	一人称	ボク	2	0	2	0	PRD-l00016		PRD-l00016	
+uid	PRD-004	一人称	ボク	8	0	8	0	PRD-l00023		PRD-l00023	
+uid	PRD-005	一人称	ボク	4	0	3	0	PRD-l00074		PRD-l00087	
+uid	PRD-005	自己関連候補	自分	1	0	1	0	PRD-l00087		PRD-l00087	
+uid	PRD-006	一人称	ボク	5	0	5	0	PRD-l00103		PRD-l00103	
+uid	PRD-007	一人称	ボク	2	0	2	0	PRD-l00144		PRD-l00144	
+uid	PRD-008	一人称	ボク	3	0	3	0	PRD-l00178		PRD-l00178	
+uid	PRD-009	一人称	ボク	6	0	6	0	PRD-l00228		PRD-l00228	
+uid	PRD-010	一人称	ボク	3	0	3	0	PRD-l00275		PRD-l00275	
+uid	PRD-011	一人称	ボク	2	0	2	0	PRD-l00320		PRD-l00320	
+uid	PRD-012	一人称	ボク	2	0	2	0	PRD-l00354		PRD-l00354	
+uid	PRD-013	一人称	ボク	2	0	2	0	PRD-l00390		PRD-l00390	
+uid	PRD-014	一人称	ボク	3	0	3	0	PRD-l00405		PRD-l00405	
+uid	PRD-015	一人称	ボク	1	0	1	0	PRD-l00452		PRD-l00452	
+uid	PRD-015	自己関連候補	自分	1	0	1	0	PRD-l00465		PRD-l00465	
+uid	PRD-016	一人称	ボク	4	0	4	0	PRD-l00482		PRD-l00482	
+uid	PRD-016	自己関連候補	自分	1	0	1	0	PRD-l00487		PRD-l00487	
+uid	PRD-017	一人称	ボク	2	0	2	0	PRD-l00541		PRD-l00541	
+uid	PRD-018	一人称	ボク	3	0	3	0	PRD-l00565		PRD-l00565	
+uid	PRD-019	一人称	ボク	2	0	2	0	PRD-l00621		PRD-l00621	
+uid	PRD-019	自己関連候補	自分	1	0	1	0	PRD-l00633		PRD-l00633	
+uid	PRD-020	一人称	ボク	9	0	9	0	PRD-l00645		PRD-l00645	
+uid	PRD-021	一人称	ボク	5	0	5	0	PRD-l00684		PRD-l00684	
+uid	PRD-022	一人称	ボク	5	0	5	0	PRD-l00715		PRD-l00715	
+uid	PRD-023	一人称	ボク	1	0	1	0	PRD-l00740		PRD-l00740	
+uid	PRD-024	一人称	ボク	3	0	3	0	PRD-l00771		PRD-l00771	
+uid	PRD-025	一人称	ボク	3	0	3	0	PRD-l00805		PRD-l00805	
+uid	PRD-027	一人称	ボク	7	0	6	0	PRD-l00851		PRD-l00855	
+uid	PRD-028	一人称	ボク	1	0	1	0	PRD-l00883		PRD-l00883	
+uid	PRD-033	一人称	ボク	1	0	1	0	PRD-l00919		PRD-l00919	
+uid	PRD-034	一人称	ボク	2	0	2	0	PRD-l00924		PRD-l00924	
+uid	PRD-035	一人称	ボク	1	0	1	0	PRD-l00938		PRD-l00938	
+uid	PRD-037	一人称	ボク	2	0	2	0	PRD-l00990		PRD-l00990	
+uid	PRD-039	一人称	ボク	1	0	1	0	PRD-l01027		PRD-l01027	
+uid	PRD-040	一人称	ボク	1	0	1	0	PRD-l01049		PRD-l01049	
+uid	PRD-042	一人称	ボク	1	0	1	0	PRD-l01077		PRD-l01077	
+uid	PRD-044	一人称	ボク	2	0	2	0	PRD-l01121		PRD-l01121	
+uid	PRD-044	自己関連候補	自分	1	0	1	0	PRD-l01113		PRD-l01113	
+uid	PRD-045	一人称	ボク	1	0	1	0	PRD-l01134		PRD-l01134	
+uid	PRD-046	一人称	ボク	2	0	2	0	PRD-l01145		PRD-l01145	
+uid	PRD-047	一人称	ボク	2	0	2	0	PRD-l01157		PRD-l01157	
+uid	PRD-048	一人称	ボク	2	0	2	0	PRD-l01166		PRD-l01166	
+uid	PRD-049	自己関連候補	麻央	1	0	1	0	PRD-l01180		PRD-l01180	
+uid	PRD-051	一人称	ボク	2	0	2	0	PRD-l01227		PRD-l01227	
+uid	PRD-052	一人称	ボク	1	0	1	0	PRD-l01247		PRD-l01247	
+uid	PRD-054	一人称	ボク	0	2	0	0		PRD-l01293		
+uid	PRD-055	一人称	ボク	1	0	1	0	PRD-l01319		PRD-l01319	
+uid	PRD-057	一人称	ボク	0	2	0	0		PRD-l01374		
+uid	PRD-058	一人称	ボク	2	0	2	0	PRD-l01391		PRD-l01391	
+uid	PRD-061	一人称	ボク	1	0	1	0	PRD-l01454		PRD-l01454	
+uid	PRD-062	一人称	ボク	1	0	1	0	PRD-l01489		PRD-l01489	
+uid	PRD-063	一人称	ボク	2	0	1	0	PRD-l01497		PRD-l01507	
+uid	PRD-063	自己関連候補	自分	1	0	1	0	PRD-l01505		PRD-l01505	
+uid	PRD-064	一人称	ボク	1	0	1	0	PRD-l01525		PRD-l01525	
+uid	PRD-065	一人称	ボク	3	0	3	0	PRD-l01538		PRD-l01538	
+uid	PRD-067	自己関連候補	自分	1	0	1	0	PRD-l01584		PRD-l01584	
+uid	PRD-068	一人称	ボク	1	0	1	0	PRD-l01610		PRD-l01610	
+uid	PRD-069	一人称	ボク	3	0	3	0	PRD-l01615		PRD-l01615	
+uid	PRD-070	一人称	ボク	1	0	1	0	PRD-l01651		PRD-l01651	
+uid	PRD-071	一人称	ボク	1	0	1	0	PRD-l01662		PRD-l01662	
+uid	PRD-072	自己関連候補	我ながら	1	0	1	0	PRD-l01689		PRD-l01689	
+uid	PRD-073	一人称	ボク	1	0	1	0	PRD-l01714		PRD-l01714	
+uid	PRD-080	一人称	ボク	1	0	1	0	PRD-l01840		PRD-l01840	
+uid	PRD-083	一人称	ボク	3	0	3	0	PRD-l01891		PRD-l01891	
+uid	PRD-084	一人称	ボク	1	0	1	0	PRD-l01925		PRD-l01925	
+uid	PRD-084	自己関連候補	自分	1	0	1	0	PRD-l01921		PRD-l01921	
+uid	PRD-085	一人称	ボク	1	0	1	0	PRD-l01937		PRD-l01937	
+uid	PRD-086	一人称	ボク	1	0	0	0	PRD-l01949			
+uid	PRD-087	一人称	ボク	2	0	2	0	PRD-l01954		PRD-l01954	
+uid	PRD-088	一人称	ボク	2	0	0	0	PRD-l01965			
+uid	PRD-089	一人称	ボク	1	0	1	0	PRD-l01980		PRD-l01980	
+uid	PRD-090	一人称	ボク	1	0	0	0	PRD-l01991			
+uid	PRD-093	一人称	ボク	1	0	1	0	PRD-l02022		PRD-l02022	
+uid	PRD-094	一人称	ボク	1	0	0	0	PRD-l02033			
+uid	PRD-097	一人称	ボク	1	0	1	0	PRD-l02066		PRD-l02066	
+uid	PRD-098	一人称	ボク	1	0	0	0	PRD-l02077			
+uid	PRD-101	一人称	ボク	2	0	2	0	PRD-l02112		PRD-l02112	
+uid	PRD-102	一人称	ボク	2	0	0	0	PRD-l02123			
+uid	PRD-103	一人称	ボク	2	0	2	0	PRD-l02132		PRD-l02132	
+uid	PRD-103	自己関連候補	自分	1	0	0	0	PRD-l02129			
+uid	PRD-104	一人称	ボク	2	0	0	0	PRD-l02143			
+uid	PRD-104	自己関連候補	自分	1	0	0	0	PRD-l02140			
+uid	PRD-105	一人称	ボク	1	0	1	0	PRD-l02158		PRD-l02158	
+uid	PRD-106	一人称	ボク	1	0	0	0	PRD-l02169			
+uid	PRD-113	一人称	ボク	1	0	1	0	PRD-l02244		PRD-l02244	
+uid	PRD-114	一人称	ボク	1	0	0	0	PRD-l02255			
+uid	PRD-119	一人称	ボク	1	0	1	0	PRD-l02305		PRD-l02305	
+uid	PRD-119	自己関連候補	自分	1	0	1	0	PRD-l02312		PRD-l02312	
+uid	PRD-120	一人称	ボク	1	0	0	0	PRD-l02316			
+uid	PRD-120	自己関連候補	自分	1	0	0	0	PRD-l02323			
+uid	PRD-123	一人称	ボク	4	0	4	0	PRD-l02349		PRD-l02349	
+uid	PRD-124	一人称	ボク	4	0	0	0	PRD-l02360			
+uid	PRD-127	一人称	ボク	1	0	1	0	PRD-l02393		PRD-l02393	
+uid	PRD-128	一人称	ボク	1	0	0	0	PRD-l02404			
+uid	PRD-129	一人称	ボク	2	0	2	0	PRD-l02415		PRD-l02415	
+uid	PRD-130	一人称	ボク	2	0	0	0	PRD-l02426			
+uid	PRD-133	一人称	ボク	1	0	1	0	PRD-l02464		PRD-l02464	
+uid	SUP-001	一人称	ボク	3	0	3	0	SUP-l00013		SUP-l00013	
+uid	SUP-002	一人称	ボク	1	0	1	0	SUP-l00038		SUP-l00038	
+uid	SUP-003	一人称	ボク	1	0	1	0	SUP-l00050		SUP-l00050	
+uid	SUP-005	一人称	ボク	1	0	1	0	SUP-l00100		SUP-l00100	
+uid	SUP-006	一人称	ボク	1	0	1	0	SUP-l00120		SUP-l00120	
+uid	SUP-007	一人称	ボク	1	0	1	0	SUP-l00133		SUP-l00133	
+uid	SUP-008	一人称	ボク	4	0	4	0	SUP-l00159		SUP-l00159	
+uid	SUP-009	一人称	ボク	1	0	1	0	SUP-l00174		SUP-l00174	
+uid	SUP-010	一人称	ボク	2	0	2	0	SUP-l00197		SUP-l00197	
+uid	SUP-011	一人称	ボク	1	0	1	0	SUP-l00213		SUP-l00213	
+uid	SUP-017	一人称	ボク	2	0	1	0	SUP-l00348		SUP-l00348	
+uid	SUP-018	一人称	ボク	1	0	1	0	SUP-l00368		SUP-l00368	
+uid	SUP-020	一人称	ボク	1	0	1	0	SUP-l00416		SUP-l00416	
+uid	SUP-021	一人称	ボク	4	0	4	0	SUP-l00435		SUP-l00435	
+uid	SUP-022	一人称	ボク	1	0	1	0	SUP-l00457		SUP-l00457	
+uid	SUP-023	一人称	ボク	1	0	1	0	SUP-l00484		SUP-l00484	
+uid	SUP-023	自己関連候補	自分	1	0	1	0	SUP-l00484		SUP-l00484	
+uid	SUP-024	一人称	ボク	1	0	1	0	SUP-l00499		SUP-l00499	
+uid	SUP-025	一人称	ボク	1	0	1	0	SUP-l00522		SUP-l00522	
+uid	SUP-026	一人称	ボク	2	0	2	0	SUP-l00538		SUP-l00538	
+uid	SUP-027	一人称	ボク	2	0	2	0	SUP-l00569		SUP-l00569	
+uid	SUP-028	一人称	ボク	2	0	2	0	SUP-l00588		SUP-l00588	
+uid	SUP-030	一人称	ボク	4	0	4	0	SUP-l00624		SUP-l00624	
+uid	SUP-031	一人称	ボク	1	0	1	0	SUP-l00655		SUP-l00655	
+uid	SUP-034	一人称	ボク	0	1	0	0		SUP-l00711		
+uid	SUP-036	一人称	ボク	3	0	0	0	SUP-l00761			
+uid	SUP-037	一人称	ボク	2	1	2	0	SUP-l00777	SUP-l00785	SUP-l00777	
+uid	SUP-038	一人称	ボク	1	0	1	0	SUP-l00802		SUP-l00802	
+uid	SUP-039	一人称	ボク	1	0	0	0	SUP-l00823			
+uid	SUP-040	一人称	ボク	2	0	2	0	SUP-l00848		SUP-l00848	
+uid	SUP-040	一人称	俺	1	0	0	0	SUP-l00846			
+uid	SUP-041	一人称	ボク	1	0	0	0	SUP-l00875			
+uid	SUP-042	一人称	ボク	1	0	0	0	SUP-l00894			
+uid	SUP-043	自己関連候補	自分	1	0	1	0	SUP-l00916		SUP-l00916	
+uid	SUP-044	一人称	ボク	5	0	5	0	SUP-l00928		SUP-l00928	
+uid	SUP-045	一人称	ボク	1	0	1	0	SUP-l00954		SUP-l00954	
+uid	SUP-045	自己関連候補	有村麻央	1	0	1	0	SUP-l00954		SUP-l00954	
+uid	SUP-046	一人称	ボク	2	0	2	0	SUP-l00981		SUP-l00981	
+uid	SUP-047	一人称	ボク	3	0	3	0	SUP-l00998		SUP-l00998	
+uid	SUP-047	自己関連候補	自分	1	0	1	0	SUP-l00994		SUP-l00994	
+uid	SUP-048	一人称	ボク	1	0	1	0	SUP-l01010		SUP-l01010	
+uid	SUP-049	一人称	ボク	3	0	3	0	SUP-l01038		SUP-l01038	
+uid	SUP-050	一人称	ボク	1	0	1	0	SUP-l01065		SUP-l01065	
+uid	SUP-051	一人称	ボク	1	0	1	0	SUP-l01088		SUP-l01088	
+uid	SUP-052	一人称	ボク	1	0	1	0	SUP-l01108		SUP-l01108	
+uid	SUP-056	一人称	ボク	1	0	1	0	SUP-l01192		SUP-l01192	
+uid	SUP-057	一人称	ボク	2	0	2	0	SUP-l01205		SUP-l01205	
+uid	SUP-058	一人称	ボク	1	0	1	0	SUP-l01237		SUP-l01237	
+uid	SUP-059	一人称	ボク	4	0	4	0	SUP-l01244		SUP-l01244	
+uid	SUP-059	自己関連候補	自分	1	0	1	0	SUP-l01246		SUP-l01246	
+uid	SUP-061	一人称	ボク	1	0	1	0	SUP-l01297		SUP-l01297	
+uid	SUP-062	一人称	ボク	1	0	1	0	SUP-l01313		SUP-l01313	
+uid	SUP-063	一人称	ボク	6	0	6	0	SUP-l01329		SUP-l01329	
+uid	SUP-065	一人称	ボク	1	0	1	0	SUP-l01374		SUP-l01374	
+uid	SUP-066	一人称	ボク	1	0	1	0	SUP-l01393		SUP-l01393	
+uid	SUP-067	一人称	ボク	1	0	1	0	SUP-l01411		SUP-l01411	
+uid	SUP-068	一人称	ボク	2	0	2	0	SUP-l01442		SUP-l01442	
+uid	SUP-069	一人称	ボク	1	0	1	0	SUP-l01462		SUP-l01462	
+uid	SUP-070	一人称	ボク	1	0	1	0	SUP-l01479		SUP-l01479	
+uid	SUP-073	一人称	ボク	1	0	1	0	SUP-l01550		SUP-l01550	
+uid	SUP-074	一人称	ボク	3	0	3	0	SUP-l01572		SUP-l01572	
+uid	SUP-075	一人称	ボク	1	0	1	0	SUP-l01585		SUP-l01585	
+uid	SUP-076	一人称	ボク	1	0	1	0	SUP-l01611		SUP-l01611	
+uid	SUP-077	一人称	ボク	3	0	3	0	SUP-l01627		SUP-l01627	
+uid	SUP-080	自己関連候補	自分	1	0	1	0	SUP-l01694		SUP-l01694	
+uid	SUP-081	一人称	ボク	4	0	4	0	SUP-l01722		SUP-l01722	
+uid	SUP-082	一人称	ボク	1	0	1	0	SUP-l01745		SUP-l01745	
+uid	SUP-085	一人称	ボク	2	0	2	0	SUP-l01803		SUP-l01803	
+uid	SUP-086	一人称	ボク	1	0	1	0	SUP-l01817		SUP-l01817	
+uid	SUP-088	一人称	ボク	1	0	1	0	SUP-l01867		SUP-l01867	
+uid	SUP-089	一人称	ボク	3	0	3	0	SUP-l01884		SUP-l01884	
+uid	SUP-090	一人称	ボク	3	0	3	0	SUP-l01905		SUP-l01905	
+uid	SUP-091	一人称	ボク	2	0	2	0	SUP-l01932		SUP-l01932	
+uid	SUP-093	一人称	ボク	2	0	2	0	SUP-l01968		SUP-l01968	
+uid	PID-001	一人称	ボク	4	0	4	0	PID-l00005		PID-l00005	
+uid	PID-002	一人称	ボク	3	0	3	0	PID-l00043		PID-l00043	
+uid	PID-002	自己関連候補	自分	3	0	1	0	PID-l00032		PID-l00055	
+uid	PID-003	一人称	ボク	13	0	13	0	PID-l00071		PID-l00071	
+uid	PID-004	一人称	ボク	1	0	1	0	PID-l00124		PID-l00124	
+uid	PID-005	一人称	ボク	3	0	3	0	PID-l00145		PID-l00145	
+uid	PID-006	一人称	ボク	3	0	3	0	PID-l00206		PID-l00206	
+uid	PID-007	一人称	ボク	5	0	5	0	PID-l00225		PID-l00225	
+uid	PID-007	自己関連候補	有村麻央	1	0	1	0	PID-l00251		PID-l00251	
+uid	PID-007	自己関連候補	自分	1	0	1	0	PID-l00245		PID-l00245	
+uid	PID-008	一人称	ボク	2	0	2	0	PID-l00262		PID-l00262	
+uid	PID-009	一人称	ボク	1	0	1	0	PID-l00347		PID-l00347	
+uid	PID-009	自己関連候補	有村麻央様	1	0	0	0	PID-l00323			
+uid	PID-009	自己関連候補	麻央ちゃん	1	0	0	0	PID-l00317			
+uid	PID-010	一人称	ボク	6	0	6	0	PID-l00368		PID-l00368	
+uid	PID-011	一人称	ボク	2	0	2	0	PID-l00435		PID-l00435	
+uid	PID-011	自己関連候補	自分	1	0	1	0	PID-l00440		PID-l00440	
+uid	PID-012	一人称	ボク	6	0	6	0	PID-l00489		PID-l00489	
+uid	PID-013	一人称	ボク	4	0	4	0	PID-l00530		PID-l00530	
+uid	PID-013	自己関連候補	自分	1	0	1	0	PID-l00528		PID-l00528	
+uid	PID-014	一人称	ボク	2	0	2	0	PID-l00573		PID-l00573	
+uid	PID-015	一人称	ボク	2	0	2	0	PID-l00651		PID-l00651	
+uid	PID-015	自己関連候補	麻央ちゃん先輩	1	0	1	0	PID-l00620		PID-l00620	
+uid	PID-016	一人称	ボク	5	0	5	0	PID-l00689		PID-l00689	
+uid	PID-017	一人称	ボク	4	0	4	0	PID-l00730		PID-l00730	
+uid	PID-018	一人称	ボク	8	0	5	0	PID-l00777		PID-l00777	
+uid	PID-018	自己関連候補	有村麻央	1	0	0	0	PID-l00796			
+uid	PID-019	一人称	ボク	4	1	2	0	PID-l00824	PID-l00843	PID-l00846	
+uid	PID-019	一人称	わたし	1	0	0	0	PID-l00819			
+uid	PID-020	一人称	ボク	7	0	7	0	PID-l00866		PID-l00866	
+uid	PID-021	一人称	ボク	8	0	8	0	PID-l00910		PID-l00910	
+uid	PID-022	一人称	ボク	7	0	7	0	PID-l00975		PID-l00975	
+uid	PID-023	一人称	ボク	8	1	2	0	PID-l01010	PID-l01022	PID-l01032	
+uid	PID-024	一人称	ボク	5	0	4	0	PID-l01063		PID-l01063	
+uid	PID-025	一人称	ボク	2	0	2	0	PID-l01121		PID-l01121	
+uid	PID-026	一人称	ボク	6	0	4	0	PID-l01135		PID-l01154	
+uid	PID-027	一人称	ボク	2	0	2	0	PID-l01177		PID-l01177	
+uid	PID-028	一人称	ボク	8	0	5	0	PID-l01219		PID-l01219	
+uid	PID-028	自己関連候補	悪村麻央	1	0	1	0	PID-l01244		PID-l01244	
+uid	PID-029	一人称	ボク	5	0	4	0	PID-l01273		PID-l01273	
+uid	PID-030	一人称	ボク	3	0	3	0	PID-l01349		PID-l01349	
+uid	PID-030	自己関連候補	有村麻央	1	0	1	0	PID-l01332		PID-l01332	
+uid	PID-033	一人称	ボク	5	0	3	0	PID-l01437		PID-l01441	
+uid	PID-034	一人称	ボク	2	0	2	0	PID-l01523		PID-l01523	
+uid	PID-037	一人称	ボク	2	0	0	0	PID-l01650			
+uid	PID-041	一人称	ボク	6	0	5	0	PID-l01817		PID-l01817	
+uid	PID-042	一人称	ボク	1	0	0	0	PID-l01875			
+uid	PID-042	自己関連候補	有村麻央	1	0	0	0	PID-l01862			
+uid	PID-050	一人称	ボク	2	0	2	0	PID-l02211		PID-l02211	
+uid	EVT-001	一人称	ボク	4	0	4	0	EVT-l00046		EVT-l00046	
+uid	EVT-002	一人称	ボク	5	0	5	0	EVT-l00091		EVT-l00091	
+uid	EVT-002	自己関連候補	自分	1	0	1	0	EVT-l00105		EVT-l00105	
+uid	EVT-003	一人称	ボク	4	0	4	0	EVT-l00178		EVT-l00178	
+uid	EVT-004	一人称	ボク	1	0	1	0	EVT-l00268		EVT-l00268	
+uid	EVT-005	一人称	ボク	2	0	1	0	EVT-l00354		EVT-l00354	
+uid	EVT-006	一人称	ボク	3	0	3	0	EVT-l00431		EVT-l00431	
+uid	EVT-007	一人称	ボク	2	0	1	0	EVT-l00495		EVT-l00495	
+uid	EVT-008	一人称	ボク	5	0	2	0	EVT-l00540		EVT-l00544	
+uid	EVT-009	一人称	ボク	8	0	8	0	EVT-l00595		EVT-l00595	
+uid	EVT-009	自己関連候補	自分	1	0	1	0	EVT-l00596		EVT-l00596	
+uid	EVT-010	一人称	ボク	5	0	5	0	EVT-l00689		EVT-l00689	
+uid	EVT-011	一人称	ボク	8	0	5	0	EVT-l00734		EVT-l00734	
+uid	EVT-011	自己関連候補	有村麻央	1	0	0	0	EVT-l00768			
+uid	EVT-012	一人称	ボク	3	0	3	0	EVT-l00819		EVT-l00819	
+uid	EVT-014	一人称	ボク	4	1	4	0	EVT-l00993	EVT-l00999	EVT-l00993	
+uid	EVT-015	一人称	ボク	2	0	2	0	EVT-l01101		EVT-l01101	
+uid	EVT-015	自己関連候補	自分	1	0	1	0	EVT-l01104		EVT-l01104	
+uid	EVT-016	一人称	ボク	2	0	2	0	EVT-l01159		EVT-l01159	
+uid	EVT-017	一人称	ボク	1	0	0	0	EVT-l01198			
+uid	EVT-019	一人称	ボク	6	2	5	0	EVT-l01334	EVT-l01376	EVT-l01334	
+uid	EVT-020	一人称	ボク	2	0	2	0	EVT-l01462		EVT-l01462	
+uid	EVT-021	一人称	ボク	3	0	3	0	EVT-l01486		EVT-l01486	
+uid	EVT-023	一人称	ボク	1	0	1	0	EVT-l01624		EVT-l01624	
+uid	EVT-023	自己関連候補	自分	1	0	1	0	EVT-l01610		EVT-l01610	
+uid	EVT-024	一人称	ボク	8	0	0	0	EVT-l01632			
+uid	EVT-025	一人称	ボク	3	0	3	0	EVT-l01692		EVT-l01692	
+uid	EVT-029	一人称	ボク	2	0	0	0	EVT-l01965			
+uid	EVT-031	一人称	ボク	1	5	1	0	EVT-l02095	EVT-l02046	EVT-l02095	
+uid	EVT-032	一人称	ボク	4	0	1	0	EVT-l02112		EVT-l02159	
+uid	EVT-033	一人称	ボク	2	0	1	0	EVT-l02195		EVT-l02230	
+uid	EVT-034	一人称	ボク	5	0	5	0	EVT-l02256		EVT-l02256	
+uid	EVT-035	一人称	ボク	5	2	5	0	EVT-l02314	EVT-l02339	EVT-l02314	
+uid	EVT-041	一人称	ボク	3	0	3	0	EVT-l02726		EVT-l02726	
+uid	EVT-042	一人称	ボク	2	0	2	0	EVT-l02781		EVT-l02781	
+uid	EVT-043	一人称	ボク	2	0	2	0	EVT-l02826		EVT-l02826	
+uid	EVT-044	一人称	ボク	2	0	2	0	EVT-l02907		EVT-l02907	
+uid	EVT-046	一人称	ボク	10	0	10	0	EVT-l02995		EVT-l02995	
+uid	MAIN-026	一人称	ボク	1	0	1	0	MAIN-l01873		MAIN-l01873	

@@ -1,0 +1,448 @@
+scope	key	item	value	speech	monologue	example_speech	example_monologue	speech_lid	monologue_lid	example_speech_lid	example_monologue_lid
+file	有村麻央1〜37全分岐.docx	行	全行	1324	39	1184	0	AFF-l00009	AFF-l00048	AFF-l00009	
+file	有村麻央プロデュースコミュ定期公演『初』-全分岐.docx	行	全行	523	0	499	0	PRD-l00007		PRD-l00007	
+file	有村麻央プロデュースコミュNEXT IDOL AUDITION.docx	行	全行	102	0	99	0	PRD-l00938		PRD-l00938	
+file	有村麻央プロデュースコミュHatsuboshi IDOL FESTIVAL.docx	行	全行	25	0	23	0	PRD-l01140		PRD-l01140	
+file	有村麻央授業-全分岐.docx	行	全行	51	12	48	0	PRD-l01187	PRD-l01293	PRD-l01187	
+file	有村麻央おでかけ-全分岐.docx	行	全行	261	0	249	0	PRD-l01454		PRD-l01454	
+file	有村麻央営業-全分岐.docx	行	全行	214	0	102	0	PRD-l01930		PRD-l01930	
+file	有村麻央その他.docx	行	全行	10	0	10	0	PRD-l02460		PRD-l02460	
+file	有村麻央サポートコミュ.docx	行	全行	745	10	675	0	SUP-l00007	SUP-l00318	SUP-l00007	
+file	有村麻央Pアイドルコミュ.docx	行	全行	837	4	717	0	PID-l00004	PID-l00843	PID-l00004	
+file	有村麻央イベントコミュ.docx	行	全行	767	47	649	0	EVT-l00003	EVT-l00391	EVT-l00003	
+file	初星コミュ-全分岐.docx	行	全行	10	0	10	0	MAIN-l01845		MAIN-l01845	
+prefix	AFF	行	全行	1324	39	1184	0	AFF-l00009	AFF-l00048	AFF-l00009	
+prefix	PRD	行	全行	1186	12	1030	0	PRD-l00007	PRD-l01293	PRD-l00007	
+prefix	SUP	行	全行	745	10	675	0	SUP-l00007	SUP-l00318	SUP-l00007	
+prefix	PID	行	全行	837	4	717	0	PID-l00004	PID-l00843	PID-l00004	
+prefix	EVT	行	全行	767	47	649	0	EVT-l00003	EVT-l00391	EVT-l00003	
+prefix	MAIN	行	全行	10	0	10	0	MAIN-l01845		MAIN-l01845	
+uid	AFF-01	行	全行	33	7	30	0	AFF-l00009	AFF-l00048	AFF-l00009	
+uid	AFF-02	行	全行	24	0	2	0	AFF-l00071		AFF-l00071	
+uid	AFF-03	行	全行	40	0	39	0	AFF-l00156		AFF-l00156	
+uid	AFF-04	行	全行	33	0	31	0	AFF-l00220		AFF-l00220	
+uid	AFF-05	行	全行	37	0	35	0	AFF-l00280		AFF-l00280	
+uid	AFF-06	行	全行	36	0	34	0	AFF-l00338		AFF-l00341	
+uid	AFF-07	行	全行	43	0	40	0	AFF-l00416		AFF-l00416	
+uid	AFF-08	行	全行	44	0	41	0	AFF-l00495		AFF-l00495	
+uid	AFF-09	行	全行	34	7	30	0	AFF-l00584	AFF-l00631	AFF-l00588	
+uid	AFF-10	行	全行	50	0	47	0	AFF-l00651		AFF-l00655	
+uid	AFF-10.5	行	全行	13	0	12	0	AFF-l00734		AFF-l00735	
+uid	AFF-11	行	全行	24	0	24	0	AFF-l00765		AFF-l00765	
+uid	AFF-12	行	全行	53	4	48	0	AFF-l00812	AFF-l00848	AFF-l00812	
+uid	AFF-13	行	全行	45	0	41	0	AFF-l00928		AFF-l00932	
+uid	AFF-14	行	全行	46	0	42	0	AFF-l01026		AFF-l01026	
+uid	AFF-15	行	全行	55	0	46	0	AFF-l01111		AFF-l01130	
+uid	AFF-16	行	全行	16	0	16	0	AFF-l01205		AFF-l01205	
+uid	AFF-17	行	全行	32	0	32	0	AFF-l01249		AFF-l01249	
+uid	AFF-18	行	全行	28	0	25	0	AFF-l01305		AFF-l01305	
+uid	AFF-19	行	全行	27	0	26	0	AFF-l01392		AFF-l01392	
+uid	AFF-20	行	全行	41	0	37	0	AFF-l01451		AFF-l01451	
+uid	AFF-21	行	全行	38	3	36	0	AFF-l01520	AFF-l01527	AFF-l01523	
+uid	AFF-22	行	全行	29	0	26	0	AFF-l01620		AFF-l01620	
+uid	AFF-23	行	全行	39	2	35	0	AFF-l01700	AFF-l01698	AFF-l01703	
+uid	AFF-24	行	全行	6	0	4	0	AFF-l01854		AFF-l01854	
+uid	AFF-25	行	全行	42	2	41	0	AFF-l01873	AFF-l01906	AFF-l01873	
+uid	AFF-26	行	全行	25	0	22	0	AFF-l01960		AFF-l01960	
+uid	AFF-27	行	全行	46	2	41	0	AFF-l02023	AFF-l02092	AFF-l02023	
+uid	AFF-28	行	全行	38	0	36	0	AFF-l02130		AFF-l02130	
+uid	AFF-29	行	全行	44	1	44	0	AFF-l02215	AFF-l02282	AFF-l02215	
+uid	AFF-30	行	全行	30	0	29	0	AFF-l02295		AFF-l02295	
+uid	AFF-31	行	全行	29	0	25	0	AFF-l02375		AFF-l02375	
+uid	AFF-32	行	全行	41	0	40	0	AFF-l02444		AFF-l02444	
+uid	AFF-33	行	全行	50	0	44	0	AFF-l02528		AFF-l02528	
+uid	AFF-34	行	全行	26	0	22	0	AFF-l02623		AFF-l02630	
+uid	AFF-35	行	全行	23	8	18	0	AFF-l02679	AFF-l02732	AFF-l02679	
+uid	AFF-36	行	全行	29	0	8	0	AFF-l02751		AFF-l02751	
+uid	AFF-37	行	全行	35	3	35	0	AFF-l02791	AFF-l02848	AFF-l02791	
+uid	PRD-001	行	全行	1	0	1	0	PRD-l00007		PRD-l00007	
+uid	PRD-002	行	全行	2	0	2	0	PRD-l00011		PRD-l00011	
+uid	PRD-003	行	全行	2	0	2	0	PRD-l00016		PRD-l00016	
+uid	PRD-004	行	全行	25	0	24	0	PRD-l00021		PRD-l00021	
+uid	PRD-005	行	全行	23	0	21	0	PRD-l00063		PRD-l00063	
+uid	PRD-006	行	全行	25	0	25	0	PRD-l00102		PRD-l00102	
+uid	PRD-007	行	全行	22	0	21	0	PRD-l00141		PRD-l00141	
+uid	PRD-008	行	全行	21	0	21	0	PRD-l00177		PRD-l00177	
+uid	PRD-009	行	全行	23	0	23	0	PRD-l00222		PRD-l00222	
+uid	PRD-010	行	全行	22	0	20	0	PRD-l00269		PRD-l00270	
+uid	PRD-011	行	全行	17	0	17	0	PRD-l00310		PRD-l00310	
+uid	PRD-012	行	全行	17	0	15	0	PRD-l00341		PRD-l00341	
+uid	PRD-013	行	全行	19	0	18	0	PRD-l00369		PRD-l00369	
+uid	PRD-014	行	全行	21	0	19	0	PRD-l00401		PRD-l00404	
+uid	PRD-015	行	全行	17	0	16	0	PRD-l00438		PRD-l00438	
+uid	PRD-016	行	全行	25	0	20	0	PRD-l00472		PRD-l00477	
+uid	PRD-017	行	全行	22	0	22	0	PRD-l00519		PRD-l00519	
+uid	PRD-018	行	全行	24	0	21	0	PRD-l00557		PRD-l00559	
+uid	PRD-019	行	全行	27	0	26	0	PRD-l00596		PRD-l00598	
+uid	PRD-020	行	全行	23	0	23	0	PRD-l00642		PRD-l00642	
+uid	PRD-021	行	全行	25	0	25	0	PRD-l00674		PRD-l00674	
+uid	PRD-022	行	全行	12	0	12	0	PRD-l00715		PRD-l00715	
+uid	PRD-023	行	全行	17	0	17	0	PRD-l00740		PRD-l00740	
+uid	PRD-024	行	全行	14	0	14	0	PRD-l00770		PRD-l00770	
+uid	PRD-025	行	全行	15	0	15	0	PRD-l00799		PRD-l00799	
+uid	PRD-026	行	全行	13	0	12	0	PRD-l00827		PRD-l00827	
+uid	PRD-027	行	全行	18	0	16	0	PRD-l00851		PRD-l00855	
+uid	PRD-028	行	全行	3	0	3	0	PRD-l00881		PRD-l00881	
+uid	PRD-029	行	全行	3	0	3	0	PRD-l00887		PRD-l00887	
+uid	PRD-030	行	全行	3	0	3	0	PRD-l00892		PRD-l00892	
+uid	PRD-031	行	全行	4	0	4	0	PRD-l00898		PRD-l00898	
+uid	PRD-032	行	全行	3	0	3	0	PRD-l00904		PRD-l00904	
+uid	PRD-033	行	全行	7	0	7	0	PRD-l00909		PRD-l00909	
+uid	PRD-034	行	全行	8	0	8	0	PRD-l00921		PRD-l00921	
+uid	PRD-035	行	全行	13	0	12	0	PRD-l00938		PRD-l00938	
+uid	PRD-036	行	全行	6	0	6	0	PRD-l00964		PRD-l00964	
+uid	PRD-037	行	全行	14	0	14	0	PRD-l00976		PRD-l00976	
+uid	PRD-038	行	全行	7	0	6	0	PRD-l01007		PRD-l01007	
+uid	PRD-039	行	全行	9	0	8	0	PRD-l01022		PRD-l01022	
+uid	PRD-040	行	全行	9	0	9	0	PRD-l01039		PRD-l01039	
+uid	PRD-041	行	全行	7	0	7	0	PRD-l01058		PRD-l01058	
+uid	PRD-042	行	全行	9	0	9	0	PRD-l01070		PRD-l01070	
+uid	PRD-043	行	全行	12	0	12	0	PRD-l01087		PRD-l01087	
+uid	PRD-044	行	全行	12	0	12	0	PRD-l01112		PRD-l01112	
+uid	PRD-045	行	全行	4	0	4	0	PRD-l01131		PRD-l01131	
+uid	PRD-046	行	全行	8	0	7	0	PRD-l01140		PRD-l01140	
+uid	PRD-047	行	全行	3	0	3	0	PRD-l01154		PRD-l01154	
+uid	PRD-048	行	全行	10	0	9	0	PRD-l01161		PRD-l01161	
+uid	PRD-049	行	全行	4	0	4	0	PRD-l01174		PRD-l01174	
+uid	PRD-050	行	全行	7	0	7	0	PRD-l01187		PRD-l01187	
+uid	PRD-051	行	全行	9	0	9	0	PRD-l01214		PRD-l01214	
+uid	PRD-052	行	全行	6	0	6	0	PRD-l01240		PRD-l01240	
+uid	PRD-054	行	全行	2	6	0	0	PRD-l01307	PRD-l01293		
+uid	PRD-055	行	全行	10	0	10	0	PRD-l01319		PRD-l01319	
+uid	PRD-057	行	全行	1	6	0	0	PRD-l01368	PRD-l01373		
+uid	PRD-058	行	全行	8	0	8	0	PRD-l01391		PRD-l01391	
+uid	PRD-060	行	全行	8	0	8	0	PRD-l01439		PRD-l01439	
+uid	PRD-061	行	全行	11	0	11	0	PRD-l01454		PRD-l01454	
+uid	PRD-062	行	全行	12	0	12	0	PRD-l01472		PRD-l01472	
+uid	PRD-063	行	全行	12	0	11	0	PRD-l01492		PRD-l01492	
+uid	PRD-064	行	全行	11	0	11	0	PRD-l01513		PRD-l01513	
+uid	PRD-065	行	全行	12	0	12	0	PRD-l01532		PRD-l01532	
+uid	PRD-066	行	全行	11	0	10	0	PRD-l01551		PRD-l01553	
+uid	PRD-067	行	全行	12	0	7	0	PRD-l01572		PRD-l01577	
+uid	PRD-068	行	全行	10	0	10	0	PRD-l01594		PRD-l01594	
+uid	PRD-069	行	全行	11	0	11	0	PRD-l01613		PRD-l01613	
+uid	PRD-070	行	全行	13	0	13	0	PRD-l01636		PRD-l01636	
+uid	PRD-071	行	全行	11	0	9	0	PRD-l01656		PRD-l01660	
+uid	PRD-072	行	全行	11	0	11	0	PRD-l01677		PRD-l01677	
+uid	PRD-073	行	全行	12	0	12	0	PRD-l01695		PRD-l01695	
+uid	PRD-074	行	全行	8	0	8	0	PRD-l01716		PRD-l01716	
+uid	PRD-075	行	全行	11	0	10	0	PRD-l01738		PRD-l01740	
+uid	PRD-076	行	全行	9	0	9	0	PRD-l01762		PRD-l01762	
+uid	PRD-077	行	全行	6	0	6	0	PRD-l01780		PRD-l01780	
+uid	PRD-078	行	全行	11	0	11	0	PRD-l01791		PRD-l01791	
+uid	PRD-079	行	全行	7	0	7	0	PRD-l01812		PRD-l01812	
+uid	PRD-080	行	全行	12	0	12	0	PRD-l01824		PRD-l01824	
+uid	PRD-081	行	全行	13	0	12	0	PRD-l01843		PRD-l01845	
+uid	PRD-082	行	全行	11	0	11	0	PRD-l01865		PRD-l01865	
+uid	PRD-083	行	全行	11	0	11	0	PRD-l01883		PRD-l01883	
+uid	PRD-084	行	全行	13	0	12	0	PRD-l01905		PRD-l01905	
+uid	PRD-085	行	全行	5	0	2	0	PRD-l01930		PRD-l01930	
+uid	PRD-086	行	全行	5	0	0	0	PRD-l01942			
+uid	PRD-087	行	全行	5	0	5	0	PRD-l01953		PRD-l01953	
+uid	PRD-088	行	全行	5	0	0	0	PRD-l01964			
+uid	PRD-089	行	全行	4	0	4	0	PRD-l01976		PRD-l01976	
+uid	PRD-090	行	全行	4	0	0	0	PRD-l01987			
+uid	PRD-091	行	全行	5	0	4	0	PRD-l01997		PRD-l01998	
+uid	PRD-092	行	全行	5	0	0	0	PRD-l02008			
+uid	PRD-093	行	全行	4	0	4	0	PRD-l02020		PRD-l02020	
+uid	PRD-094	行	全行	4	0	0	0	PRD-l02031			
+uid	PRD-095	行	全行	4	0	4	0	PRD-l02042		PRD-l02042	
+uid	PRD-096	行	全行	4	0	0	0	PRD-l02053			
+uid	PRD-097	行	全行	4	0	4	0	PRD-l02064		PRD-l02064	
+uid	PRD-098	行	全行	4	0	0	0	PRD-l02075			
+uid	PRD-099	行	全行	4	0	4	0	PRD-l02085		PRD-l02085	
+uid	PRD-100	行	全行	4	0	0	0	PRD-l02096			
+uid	PRD-101	行	全行	4	0	4	0	PRD-l02108		PRD-l02108	
+uid	PRD-102	行	全行	4	0	0	0	PRD-l02119			
+uid	PRD-103	行	全行	5	0	4	0	PRD-l02129		PRD-l02130	
+uid	PRD-104	行	全行	5	0	0	0	PRD-l02140			
+uid	PRD-105	行	全行	4	0	4	0	PRD-l02152		PRD-l02152	
+uid	PRD-106	行	全行	4	0	0	0	PRD-l02163			
+uid	PRD-107	行	全行	4	0	4	0	PRD-l02174		PRD-l02174	
+uid	PRD-108	行	全行	4	0	0	0	PRD-l02185			
+uid	PRD-109	行	全行	4	0	4	0	PRD-l02195		PRD-l02195	
+uid	PRD-110	行	全行	4	0	0	0	PRD-l02206			
+uid	PRD-111	行	全行	5	0	5	0	PRD-l02217		PRD-l02217	
+uid	PRD-112	行	全行	5	0	0	0	PRD-l02228			
+uid	PRD-113	行	全行	4	0	4	0	PRD-l02240		PRD-l02240	
+uid	PRD-114	行	全行	4	0	0	0	PRD-l02251			
+uid	PRD-115	行	全行	5	0	5	0	PRD-l02261		PRD-l02261	
+uid	PRD-116	行	全行	5	0	0	0	PRD-l02272			
+uid	PRD-117	行	全行	5	0	5	0	PRD-l02283		PRD-l02283	
+uid	PRD-118	行	全行	5	0	0	0	PRD-l02294			
+uid	PRD-119	行	全行	4	0	4	0	PRD-l02305		PRD-l02305	
+uid	PRD-120	行	全行	4	0	0	0	PRD-l02316			
+uid	PRD-121	行	全行	4	0	4	0	PRD-l02328		PRD-l02328	
+uid	PRD-122	行	全行	4	0	0	0	PRD-l02339			
+uid	PRD-123	行	全行	5	0	5	0	PRD-l02349		PRD-l02349	
+uid	PRD-124	行	全行	5	0	0	0	PRD-l02360			
+uid	PRD-125	行	全行	5	0	5	0	PRD-l02371		PRD-l02371	
+uid	PRD-126	行	全行	5	0	0	0	PRD-l02382			
+uid	PRD-127	行	全行	5	0	5	0	PRD-l02393		PRD-l02393	
+uid	PRD-128	行	全行	5	0	0	0	PRD-l02404			
+uid	PRD-129	行	全行	5	0	5	0	PRD-l02415		PRD-l02415	
+uid	PRD-130	行	全行	5	0	0	0	PRD-l02426			
+uid	PRD-131	行	全行	4	0	4	0	PRD-l02438		PRD-l02438	
+uid	PRD-132	行	全行	4	0	0	0	PRD-l02449			
+uid	PRD-133	行	全行	6	0	6	0	PRD-l02460		PRD-l02460	
+uid	PRD-134	行	全行	4	0	4	0	PRD-l02468		PRD-l02468	
+uid	SUP-001	行	全行	9	0	9	0	SUP-l00007		SUP-l00007	
+uid	SUP-002	行	全行	7	0	6	0	SUP-l00026		SUP-l00034	
+uid	SUP-003	行	全行	4	0	4	0	SUP-l00050		SUP-l00050	
+uid	SUP-004	行	全行	10	0	5	0	SUP-l00069		SUP-l00069	
+uid	SUP-005	行	全行	8	0	8	0	SUP-l00088		SUP-l00088	
+uid	SUP-006	行	全行	10	0	7	0	SUP-l00107		SUP-l00112	
+uid	SUP-007	行	全行	11	0	9	0	SUP-l00128		SUP-l00131	
+uid	SUP-008	行	全行	9	0	9	0	SUP-l00151		SUP-l00151	
+uid	SUP-009	行	全行	6	0	6	0	SUP-l00172		SUP-l00172	
+uid	SUP-010	行	全行	9	0	9	0	SUP-l00193		SUP-l00193	
+uid	SUP-011	行	全行	8	0	8	0	SUP-l00213		SUP-l00213	
+uid	SUP-012	行	全行	3	0	0	0	SUP-l00251			
+uid	SUP-013	行	全行	7	0	7	0	SUP-l00258		SUP-l00258	
+uid	SUP-014	行	全行	8	0	8	0	SUP-l00279		SUP-l00279	
+uid	SUP-015	行	全行	4	1	3	0	SUP-l00299	SUP-l00318	SUP-l00299	
+uid	SUP-016	行	全行	9	0	8	0	SUP-l00322		SUP-l00322	
+uid	SUP-017	行	全行	9	0	7	0	SUP-l00344		SUP-l00344	
+uid	SUP-018	行	全行	10	0	10	0	SUP-l00365		SUP-l00365	
+uid	SUP-019	行	全行	9	0	9	0	SUP-l00386		SUP-l00386	
+uid	SUP-020	行	全行	3	0	3	0	SUP-l00416		SUP-l00416	
+uid	SUP-021	行	全行	10	0	10	0	SUP-l00431		SUP-l00431	
+uid	SUP-022	行	全行	12	0	7	0	SUP-l00450		SUP-l00451	
+uid	SUP-023	行	全行	11	0	9	0	SUP-l00474		SUP-l00475	
+uid	SUP-024	行	全行	10	0	10	0	SUP-l00494		SUP-l00494	
+uid	SUP-025	行	全行	11	0	9	0	SUP-l00515		SUP-l00517	
+uid	SUP-026	行	全行	9	2	9	0	SUP-l00537	SUP-l00541	SUP-l00537	
+uid	SUP-027	行	全行	13	0	5	0	SUP-l00558		SUP-l00569	
+uid	SUP-028	行	全行	11	0	9	0	SUP-l00579		SUP-l00581	
+uid	SUP-029	行	全行	6	0	6	0	SUP-l00602		SUP-l00602	
+uid	SUP-030	行	全行	12	0	12	0	SUP-l00623		SUP-l00623	
+uid	SUP-031	行	全行	9	0	9	0	SUP-l00645		SUP-l00645	
+uid	SUP-032	行	全行	10	0	10	0	SUP-l00666		SUP-l00666	
+uid	SUP-033	行	全行	12	0	11	0	SUP-l00688		SUP-l00689	
+uid	SUP-034	行	全行	10	2	9	0	SUP-l00708	SUP-l00711	SUP-l00714	
+uid	SUP-035	行	全行	9	0	9	0	SUP-l00730		SUP-l00730	
+uid	SUP-036	行	全行	7	0	0	0	SUP-l00758			
+uid	SUP-037	行	全行	10	2	10	0	SUP-l00774	SUP-l00785	SUP-l00774	
+uid	SUP-038	行	全行	8	0	7	0	SUP-l00795		SUP-l00795	
+uid	SUP-039	行	全行	9	0	4	0	SUP-l00816		SUP-l00825	
+uid	SUP-040	行	全行	10	0	9	0	SUP-l00837		SUP-l00837	
+uid	SUP-041	行	全行	2	0	0	0	SUP-l00875			
+uid	SUP-042	行	全行	7	0	3	0	SUP-l00881		SUP-l00881	
+uid	SUP-043	行	全行	5	0	5	0	SUP-l00903		SUP-l00903	
+uid	SUP-044	行	全行	10	0	10	0	SUP-l00923		SUP-l00923	
+uid	SUP-045	行	全行	6	0	6	0	SUP-l00949		SUP-l00949	
+uid	SUP-046	行	全行	9	0	9	0	SUP-l00969		SUP-l00969	
+uid	SUP-047	行	全行	8	0	8	0	SUP-l00989		SUP-l00989	
+uid	SUP-048	行	全行	10	0	9	0	SUP-l01007		SUP-l01007	
+uid	SUP-049	行	全行	8	3	8	0	SUP-l01032	SUP-l01027	SUP-l01032	
+uid	SUP-050	行	全行	11	0	7	0	SUP-l01048		SUP-l01054	
+uid	SUP-051	行	全行	8	0	8	0	SUP-l01070		SUP-l01070	
+uid	SUP-052	行	全行	7	0	7	0	SUP-l01090		SUP-l01090	
+uid	SUP-053	行	全行	9	0	9	0	SUP-l01112		SUP-l01112	
+uid	SUP-054	行	全行	11	0	11	0	SUP-l01134		SUP-l01134	
+uid	SUP-055	行	全行	8	0	8	0	SUP-l01155		SUP-l01155	
+uid	SUP-056	行	全行	9	0	9	0	SUP-l01175		SUP-l01175	
+uid	SUP-057	行	全行	10	0	10	0	SUP-l01197		SUP-l01197	
+uid	SUP-058	行	全行	5	0	5	0	SUP-l01220		SUP-l01220	
+uid	SUP-059	行	全行	9	0	9	0	SUP-l01240		SUP-l01240	
+uid	SUP-060	行	全行	2	0	0	0	SUP-l01279			
+uid	SUP-061	行	全行	9	0	9	0	SUP-l01287		SUP-l01287	
+uid	SUP-062	行	全行	12	0	12	0	SUP-l01303		SUP-l01303	
+uid	SUP-063	行	全行	12	0	12	0	SUP-l01326		SUP-l01326	
+uid	SUP-064	行	全行	2	0	2	0	SUP-l01349		SUP-l01349	
+uid	SUP-065	行	全行	3	0	3	0	SUP-l01367		SUP-l01367	
+uid	SUP-066	行	全行	6	0	6	0	SUP-l01391		SUP-l01391	
+uid	SUP-067	行	全行	4	0	4	0	SUP-l01411		SUP-l01411	
+uid	SUP-068	行	全行	11	0	11	0	SUP-l01431		SUP-l01431	
+uid	SUP-069	行	全行	5	0	5	0	SUP-l01455		SUP-l01455	
+uid	SUP-070	行	全行	4	0	4	0	SUP-l01479		SUP-l01479	
+uid	SUP-071	行	全行	3	0	3	0	SUP-l01499		SUP-l01499	
+uid	SUP-072	行	全行	9	0	9	0	SUP-l01520		SUP-l01520	
+uid	SUP-073	行	全行	8	0	6	0	SUP-l01540		SUP-l01540	
+uid	SUP-074	行	全行	10	0	9	0	SUP-l01559		SUP-l01561	
+uid	SUP-075	行	全行	5	0	5	0	SUP-l01585		SUP-l01585	
+uid	SUP-076	行	全行	9	0	9	0	SUP-l01604		SUP-l01604	
+uid	SUP-077	行	全行	11	0	11	0	SUP-l01624		SUP-l01624	
+uid	SUP-078	行	全行	3	0	3	0	SUP-l01656		SUP-l01656	
+uid	SUP-079	行	全行	6	0	6	0	SUP-l01670		SUP-l01670	
+uid	SUP-080	行	全行	9	0	8	0	SUP-l01689		SUP-l01689	
+uid	SUP-081	行	全行	10	0	10	0	SUP-l01712		SUP-l01712	
+uid	SUP-082	行	全行	6	0	6	0	SUP-l01734		SUP-l01734	
+uid	SUP-083	行	全行	3	0	3	0	SUP-l01760		SUP-l01760	
+uid	SUP-084	行	全行	10	0	10	0	SUP-l01774		SUP-l01774	
+uid	SUP-085	行	全行	8	0	8	0	SUP-l01796		SUP-l01796	
+uid	SUP-086	行	全行	9	0	9	0	SUP-l01817		SUP-l01817	
+uid	SUP-087	行	全行	2	0	2	0	SUP-l01841		SUP-l01841	
+uid	SUP-088	行	全行	11	0	11	0	SUP-l01860		SUP-l01860	
+uid	SUP-089	行	全行	10	0	10	0	SUP-l01881		SUP-l01881	
+uid	SUP-090	行	全行	10	0	10	0	SUP-l01903		SUP-l01903	
+uid	SUP-091	行	全行	5	0	5	0	SUP-l01932		SUP-l01932	
+uid	SUP-092	行	全行	6	0	6	0	SUP-l01946		SUP-l01946	
+uid	SUP-093	行	全行	8	0	8	0	SUP-l01966		SUP-l01966	
+uid	PID-001	行	全行	17	0	16	0	PID-l00004		PID-l00004	
+uid	PID-002	行	全行	18	0	14	0	PID-l00032		PID-l00035	
+uid	PID-003	行	全行	27	0	25	0	PID-l00060		PID-l00060	
+uid	PID-004	行	全行	29	0	27	0	PID-l00098		PID-l00101	
+uid	PID-005	行	全行	31	0	30	0	PID-l00142		PID-l00142	
+uid	PID-006	行	全行	16	0	16	0	PID-l00184		PID-l00184	
+uid	PID-007	行	全行	20	0	20	0	PID-l00219		PID-l00219	
+uid	PID-008	行	全行	28	0	28	0	PID-l00255		PID-l00255	
+uid	PID-009	行	全行	31	0	24	0	PID-l00303		PID-l00303	
+uid	PID-010	行	全行	35	0	33	0	PID-l00356		PID-l00356	
+uid	PID-011	行	全行	38	0	35	0	PID-l00408		PID-l00410	
+uid	PID-012	行	全行	21	0	21	0	PID-l00488		PID-l00488	
+uid	PID-013	行	全行	26	0	26	0	PID-l00520		PID-l00520	
+uid	PID-014	行	全行	31	0	31	0	PID-l00559		PID-l00559	
+uid	PID-015	行	全行	30	0	29	0	PID-l00609		PID-l00609	
+uid	PID-016	行	全行	24	0	22	0	PID-l00687		PID-l00687	
+uid	PID-017	行	全行	24	0	24	0	PID-l00725		PID-l00725	
+uid	PID-018	行	全行	28	0	22	0	PID-l00771		PID-l00771	
+uid	PID-019	行	全行	24	1	12	0	PID-l00818	PID-l00843	PID-l00832	
+uid	PID-020	行	全行	33	0	33	0	PID-l00859		PID-l00859	
+uid	PID-021	行	全行	33	0	29	0	PID-l00905		PID-l00909	
+uid	PID-022	行	全行	20	0	18	0	PID-l00961		PID-l00961	
+uid	PID-023	行	全行	18	2	8	0	PID-l01006	PID-l01021	PID-l01024	
+uid	PID-024	行	全行	22	0	20	0	PID-l01040		PID-l01040	
+uid	PID-025	行	全行	19	0	19	0	PID-l01094		PID-l01094	
+uid	PID-026	行	全行	21	0	11	0	PID-l01131		PID-l01150	
+uid	PID-027	行	全行	17	0	17	0	PID-l01174		PID-l01174	
+uid	PID-028	行	全行	24	1	18	0	PID-l01217	PID-l01252	PID-l01217	
+uid	PID-029	行	全行	18	0	10	0	PID-l01267		PID-l01267	
+uid	PID-030	行	全行	21	0	21	0	PID-l01318		PID-l01318	
+uid	PID-032	行	全行	1	0	1	0	PID-l01434		PID-l01434	
+uid	PID-033	行	全行	14	0	12	0	PID-l01437		PID-l01439	
+uid	PID-034	行	全行	7	0	7	0	PID-l01519		PID-l01519	
+uid	PID-037	行	全行	11	0	0	0	PID-l01646			
+uid	PID-038	行	全行	4	0	0	0	PID-l01717			
+uid	PID-041	行	全行	18	0	12	0	PID-l01815		PID-l01815	
+uid	PID-042	行	全行	10	0	0	0	PID-l01862			
+uid	PID-043	行	全行	5	0	5	0	PID-l01909		PID-l01909	
+uid	PID-047	行	全行	8	0	7	0	PID-l02081		PID-l02081	
+uid	PID-050	行	全行	15	0	14	0	PID-l02202		PID-l02202	
+uid	EVT-001	行	全行	38	0	38	0	EVT-l00003		EVT-l00003	
+uid	EVT-002	行	全行	38	0	37	0	EVT-l00086		EVT-l00086	
+uid	EVT-003	行	全行	39	0	37	0	EVT-l00169		EVT-l00169	
+uid	EVT-004	行	全行	32	0	32	0	EVT-l00257		EVT-l00257	
+uid	EVT-005	行	全行	26	7	22	0	EVT-l00344	EVT-l00391	EVT-l00344	
+uid	EVT-006	行	全行	16	0	16	0	EVT-l00426		EVT-l00426	
+uid	EVT-007	行	全行	17	3	13	0	EVT-l00472	EVT-l00471	EVT-l00472	
+uid	EVT-008	行	全行	6	0	2	0	EVT-l00540		EVT-l00544	
+uid	EVT-009	行	全行	36	0	33	0	EVT-l00586		EVT-l00588	
+uid	EVT-010	行	全行	22	0	22	0	EVT-l00674		EVT-l00674	
+uid	EVT-011	行	全行	16	0	7	0	EVT-l00734		EVT-l00734	
+uid	EVT-012	行	全行	23	0	23	0	EVT-l00819		EVT-l00819	
+uid	EVT-013	行	全行	5	0	5	0	EVT-l00893		EVT-l00893	
+uid	EVT-014	行	全行	28	2	15	0	EVT-l00973	EVT-l00999	EVT-l00973	
+uid	EVT-015	行	全行	11	0	11	0	EVT-l01056		EVT-l01056	
+uid	EVT-016	行	全行	7	0	6	0	EVT-l01146		EVT-l01148	
+uid	EVT-017	行	全行	14	0	9	0	EVT-l01191		EVT-l01191	
+uid	EVT-018	行	全行	10	0	9	0	EVT-l01261		EVT-l01261	
+uid	EVT-019	行	全行	21	11	19	0	EVT-l01334	EVT-l01371	EVT-l01334	
+uid	EVT-020	行	全行	9	0	9	0	EVT-l01447		EVT-l01447	
+uid	EVT-021	行	全行	23	0	23	0	EVT-l01484		EVT-l01484	
+uid	EVT-022	行	全行	16	0	16	0	EVT-l01533		EVT-l01533	
+uid	EVT-023	行	全行	13	0	13	0	EVT-l01584		EVT-l01584	
+uid	EVT-024	行	全行	14	1	0	0	EVT-l01632	EVT-l01641		
+uid	EVT-025	行	全行	21	0	19	0	EVT-l01680		EVT-l01680	
+uid	EVT-029	行	全行	11	0	0	0	EVT-l01954			
+uid	EVT-031	行	全行	17	7	14	0	EVT-l02045	EVT-l02046	EVT-l02050	
+uid	EVT-032	行	全行	18	0	4	0	EVT-l02107		EVT-l02151	
+uid	EVT-033	行	全行	29	2	17	0	EVT-l02162	EVT-l02224	EVT-l02162	
+uid	EVT-034	行	全行	33	0	31	0	EVT-l02234		EVT-l02234	
+uid	EVT-035	行	全行	24	14	22	0	EVT-l02307	EVT-l02337	EVT-l02307	
+uid	EVT-037	行	全行	11	0	9	0	EVT-l02429		EVT-l02436	
+uid	EVT-041	行	全行	22	0	22	0	EVT-l02714		EVT-l02714	
+uid	EVT-042	行	全行	19	0	14	0	EVT-l02763		EVT-l02763	
+uid	EVT-043	行	全行	28	0	26	0	EVT-l02811		EVT-l02814	
+uid	EVT-044	行	全行	8	0	8	0	EVT-l02905		EVT-l02905	
+uid	EVT-045	行	全行	17	0	17	0	EVT-l02936		EVT-l02936	
+uid	EVT-046	行	全行	29	0	29	0	EVT-l02993		EVT-l02993	
+uid	MAIN-026	行	全行	9	0	9	0	MAIN-l01845		MAIN-l01845	
+uid	MAIN-058	行	全行	1	0	1	0	MAIN-l04087		MAIN-l04087	
+uid	AFF-37-EX	行	全行	0	0	0	0				
+uid	PRD-053	行	全行	0	0	0	0				
+uid	PRD-056	行	全行	0	0	0	0				
+uid	PRD-059	行	全行	0	0	0	0				
+uid	PID-031	行	全行	0	0	0	0				
+uid	PID-035	行	全行	0	0	0	0				
+uid	PID-036	行	全行	0	0	0	0				
+uid	PID-039	行	全行	0	0	0	0				
+uid	PID-040	行	全行	0	0	0	0				
+uid	PID-044	行	全行	0	0	0	0				
+uid	PID-045	行	全行	0	0	0	0				
+uid	PID-046	行	全行	0	0	0	0				
+uid	PID-048	行	全行	0	0	0	0				
+uid	PID-049	行	全行	0	0	0	0				
+uid	PID-051	行	全行	0	0	0	0				
+uid	EVT-026	行	全行	0	0	0	0				
+uid	EVT-027	行	全行	0	0	0	0				
+uid	EVT-028	行	全行	0	0	0	0				
+uid	EVT-030	行	全行	0	0	0	0				
+uid	EVT-036	行	全行	0	0	0	0				
+uid	EVT-038	行	全行	0	0	0	0				
+uid	EVT-039	行	全行	0	0	0	0				
+uid	EVT-040	行	全行	0	0	0	0				
+uid	MAIN-001	行	全行	0	0	0	0				
+uid	MAIN-002	行	全行	0	0	0	0				
+uid	MAIN-003	行	全行	0	0	0	0				
+uid	MAIN-004	行	全行	0	0	0	0				
+uid	MAIN-005	行	全行	0	0	0	0				
+uid	MAIN-006	行	全行	0	0	0	0				
+uid	MAIN-007	行	全行	0	0	0	0				
+uid	MAIN-008	行	全行	0	0	0	0				
+uid	MAIN-009	行	全行	0	0	0	0				
+uid	MAIN-010	行	全行	0	0	0	0				
+uid	MAIN-011	行	全行	0	0	0	0				
+uid	MAIN-012	行	全行	0	0	0	0				
+uid	MAIN-013	行	全行	0	0	0	0				
+uid	MAIN-014	行	全行	0	0	0	0				
+uid	MAIN-015	行	全行	0	0	0	0				
+uid	MAIN-016	行	全行	0	0	0	0				
+uid	MAIN-017	行	全行	0	0	0	0				
+uid	MAIN-018	行	全行	0	0	0	0				
+uid	MAIN-019	行	全行	0	0	0	0				
+uid	MAIN-020	行	全行	0	0	0	0				
+uid	MAIN-021	行	全行	0	0	0	0				
+uid	MAIN-022	行	全行	0	0	0	0				
+uid	MAIN-023	行	全行	0	0	0	0				
+uid	MAIN-024	行	全行	0	0	0	0				
+uid	MAIN-025	行	全行	0	0	0	0				
+uid	MAIN-027	行	全行	0	0	0	0				
+uid	MAIN-028	行	全行	0	0	0	0				
+uid	MAIN-029	行	全行	0	0	0	0				
+uid	MAIN-030	行	全行	0	0	0	0				
+uid	MAIN-031	行	全行	0	0	0	0				
+uid	MAIN-032	行	全行	0	0	0	0				
+uid	MAIN-033	行	全行	0	0	0	0				
+uid	MAIN-034	行	全行	0	0	0	0				
+uid	MAIN-035	行	全行	0	0	0	0				
+uid	MAIN-036	行	全行	0	0	0	0				
+uid	MAIN-037	行	全行	0	0	0	0				
+uid	MAIN-038	行	全行	0	0	0	0				
+uid	MAIN-039	行	全行	0	0	0	0				
+uid	MAIN-040	行	全行	0	0	0	0				
+uid	MAIN-041	行	全行	0	0	0	0				
+uid	MAIN-042	行	全行	0	0	0	0				
+uid	MAIN-043	行	全行	0	0	0	0				
+uid	MAIN-044	行	全行	0	0	0	0				
+uid	MAIN-045	行	全行	0	0	0	0				
+uid	MAIN-046	行	全行	0	0	0	0				
+uid	MAIN-047	行	全行	0	0	0	0				
+uid	MAIN-048	行	全行	0	0	0	0				
+uid	MAIN-049	行	全行	0	0	0	0				
+uid	MAIN-050	行	全行	0	0	0	0				
+uid	MAIN-051	行	全行	0	0	0	0				
+uid	MAIN-052	行	全行	0	0	0	0				
+uid	MAIN-053	行	全行	0	0	0	0				
+uid	MAIN-054	行	全行	0	0	0	0				
+uid	MAIN-055	行	全行	0	0	0	0				
+uid	MAIN-056	行	全行	0	0	0	0				
+uid	MAIN-057	行	全行	0	0	0	0				
+uid	MAIN-059	行	全行	0	0	0	0				
+uid	MAIN-060	行	全行	0	0	0	0				
+uid	MAIN-061	行	全行	0	0	0	0				
+uid	MAIN-062	行	全行	0	0	0	0				
+uid	MAIN-063	行	全行	0	0	0	0				
+uid	MAIN-064	行	全行	0	0	0	0				
+uid	MAIN-065	行	全行	0	0	0	0				
+uid	MAIN-066	行	全行	0	0	0	0				

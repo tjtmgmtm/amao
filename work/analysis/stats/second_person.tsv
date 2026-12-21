@@ -1,0 +1,127 @@
+scope	key	item	value	speech	monologue	example_speech	example_monologue	speech_lid	monologue_lid	example_speech_lid	example_monologue_lid
+file	有村麻央1〜37全分岐.docx	二人称	キミ	81	8	76	0	AFF-l00033	AFF-l00636	AFF-l00390	
+file	有村麻央1〜37全分岐.docx	二人称	あなた	7	0	7	0	AFF-l00032		AFF-l00032	
+file	有村麻央プロデュースコミュ定期公演『初』-全分岐.docx	二人称	キミ	22	0	22	0	PRD-l00034		PRD-l00034	
+file	有村麻央プロデュースコミュNEXT IDOL AUDITION.docx	二人称	キミ	5	0	5	0	PRD-l00990		PRD-l00990	
+file	有村麻央プロデュースコミュHatsuboshi IDOL FESTIVAL.docx	二人称	キミ	1	0	1	0	PRD-l01145		PRD-l01145	
+file	有村麻央おでかけ-全分岐.docx	二人称	キミ	1	0	1	0	PRD-l01543		PRD-l01543	
+file	有村麻央その他.docx	二人称	キミ	1	0	1	0	PRD-l02464		PRD-l02464	
+file	有村麻央サポートコミュ.docx	二人称	キミ	17	0	15	0	SUP-l00040		SUP-l00040	
+file	有村麻央サポートコミュ.docx	二人称	お前	2	0	0	0	SUP-l00846			
+file	有村麻央サポートコミュ.docx	二人称	あなた	1	0	0	0	SUP-l00822			
+file	有村麻央サポートコミュ.docx	二人称	君	1	0	0	0	SUP-l00128			
+file	有村麻央Pアイドルコミュ.docx	二人称	キミ	14	0	11	0	PID-l00296		PID-l00296	
+file	有村麻央Pアイドルコミュ.docx	二人称	あなた	1	0	1	0	PID-l00895		PID-l00895	
+file	有村麻央イベントコミュ.docx	二人称	キミ	31	4	20	0	EVT-l00034	EVT-l01376	EVT-l00034	
+file	有村麻央イベントコミュ.docx	二人称	あなた	1	0	0	0	EVT-l00586			
+file	初星コミュ-全分岐.docx	二人称	キミ	1	0	1	0	MAIN-l01845		MAIN-l01845	
+prefix	AFF	二人称	キミ	81	8	76	0	AFF-l00033	AFF-l00636	AFF-l00390	
+prefix	AFF	二人称	あなた	7	0	7	0	AFF-l00032		AFF-l00032	
+prefix	PRD	二人称	キミ	30	0	30	0	PRD-l00034		PRD-l00034	
+prefix	SUP	二人称	キミ	17	0	15	0	SUP-l00040		SUP-l00040	
+prefix	SUP	二人称	お前	2	0	0	0	SUP-l00846			
+prefix	SUP	二人称	あなた	1	0	0	0	SUP-l00822			
+prefix	SUP	二人称	君	1	0	0	0	SUP-l00128			
+prefix	PID	二人称	キミ	14	0	11	0	PID-l00296		PID-l00296	
+prefix	PID	二人称	あなた	1	0	1	0	PID-l00895		PID-l00895	
+prefix	EVT	二人称	キミ	31	4	20	0	EVT-l00034	EVT-l01376	EVT-l00034	
+prefix	EVT	二人称	あなた	1	0	0	0	EVT-l00586			
+prefix	MAIN	二人称	キミ	1	0	1	0	MAIN-l01845		MAIN-l01845	
+uid	AFF-01	二人称	あなた	3	0	3	0	AFF-l00032		AFF-l00032	
+uid	AFF-01	二人称	キミ	1	0	0	0	AFF-l00033			
+uid	AFF-02	二人称	キミ	3	0	0	0	AFF-l00083			
+uid	AFF-04	二人称	あなた	1	0	1	0	AFF-l00221		AFF-l00221	
+uid	AFF-06	二人称	キミ	2	0	2	0	AFF-l00390		AFF-l00390	
+uid	AFF-08	二人称	キミ	1	0	1	0	AFF-l00524		AFF-l00524	
+uid	AFF-09	二人称	キミ	4	1	4	0	AFF-l00593	AFF-l00636	AFF-l00593	
+uid	AFF-10	二人称	キミ	3	0	3	0	AFF-l00705		AFF-l00705	
+uid	AFF-11	二人称	キミ	3	0	3	0	AFF-l00777		AFF-l00777	
+uid	AFF-12	二人称	キミ	4	0	4	0	AFF-l00819		AFF-l00819	
+uid	AFF-13	二人称	キミ	5	0	5	0	AFF-l00934		AFF-l00934	
+uid	AFF-14	二人称	キミ	2	0	2	0	AFF-l01048		AFF-l01048	
+uid	AFF-16	二人称	キミ	4	0	4	0	AFF-l01217		AFF-l01217	
+uid	AFF-17	二人称	キミ	1	0	1	0	AFF-l01280		AFF-l01280	
+uid	AFF-18	二人称	キミ	2	0	2	0	AFF-l01311		AFF-l01311	
+uid	AFF-19	二人称	キミ	5	0	5	0	AFF-l01412		AFF-l01412	
+uid	AFF-19	二人称	あなた	1	0	1	0	AFF-l01401		AFF-l01401	
+uid	AFF-20	二人称	キミ	1	0	1	0	AFF-l01507		AFF-l01507	
+uid	AFF-21	二人称	キミ	2	0	2	0	AFF-l01536		AFF-l01536	
+uid	AFF-23	二人称	キミ	9	0	9	0	AFF-l01732		AFF-l01732	
+uid	AFF-24	二人称	あなた	1	0	1	0	AFF-l01861		AFF-l01861	
+uid	AFF-25	二人称	あなた	1	0	1	0	AFF-l01912		AFF-l01912	
+uid	AFF-25	二人称	キミ	1	0	1	0	AFF-l01914		AFF-l01914	
+uid	AFF-26	二人称	キミ	5	0	5	0	AFF-l01964		AFF-l01964	
+uid	AFF-27	二人称	キミ	5	1	5	0	AFF-l02053	AFF-l02093	AFF-l02053	
+uid	AFF-29	二人称	キミ	1	1	1	0	AFF-l02219	AFF-l02282	AFF-l02219	
+uid	AFF-30	二人称	キミ	1	0	1	0	AFF-l02342		AFF-l02342	
+uid	AFF-33	二人称	キミ	2	0	1	0	AFF-l02541		AFF-l02606	
+uid	AFF-34	二人称	キミ	1	0	1	0	AFF-l02641		AFF-l02641	
+uid	AFF-35	二人称	キミ	6	3	6	0	AFF-l02680	AFF-l02733	AFF-l02680	
+uid	AFF-36	二人称	キミ	3	0	3	0	AFF-l02757		AFF-l02757	
+uid	AFF-37	二人称	キミ	4	2	4	0	AFF-l02799	AFF-l02848	AFF-l02799	
+uid	PRD-004	二人称	キミ	4	0	4	0	PRD-l00034		PRD-l00034	
+uid	PRD-009	二人称	キミ	3	0	3	0	PRD-l00228		PRD-l00228	
+uid	PRD-010	二人称	キミ	2	0	2	0	PRD-l00287		PRD-l00287	
+uid	PRD-012	二人称	キミ	1	0	1	0	PRD-l00364		PRD-l00364	
+uid	PRD-013	二人称	キミ	1	0	1	0	PRD-l00379		PRD-l00379	
+uid	PRD-016	二人称	キミ	1	0	1	0	PRD-l00511		PRD-l00511	
+uid	PRD-017	二人称	キミ	1	0	1	0	PRD-l00553		PRD-l00553	
+uid	PRD-020	二人称	キミ	3	0	3	0	PRD-l00645		PRD-l00645	
+uid	PRD-023	二人称	キミ	1	0	1	0	PRD-l00757		PRD-l00757	
+uid	PRD-024	二人称	キミ	1	0	1	0	PRD-l00795		PRD-l00795	
+uid	PRD-025	二人称	キミ	1	0	1	0	PRD-l00818		PRD-l00818	
+uid	PRD-027	二人称	キミ	3	0	3	0	PRD-l00870		PRD-l00870	
+uid	PRD-037	二人称	キミ	2	0	2	0	PRD-l00990		PRD-l00990	
+uid	PRD-039	二人称	キミ	2	0	2	0	PRD-l01033		PRD-l01033	
+uid	PRD-043	二人称	キミ	1	0	1	0	PRD-l01096		PRD-l01096	
+uid	PRD-046	二人称	キミ	1	0	1	0	PRD-l01145		PRD-l01145	
+uid	PRD-065	二人称	キミ	1	0	1	0	PRD-l01543		PRD-l01543	
+uid	PRD-133	二人称	キミ	1	0	1	0	PRD-l02464		PRD-l02464	
+uid	SUP-002	二人称	キミ	2	0	2	0	SUP-l00040		SUP-l00040	
+uid	SUP-005	二人称	キミ	1	0	1	0	SUP-l00092		SUP-l00092	
+uid	SUP-007	二人称	君	1	0	0	0	SUP-l00128			
+uid	SUP-039	二人称	あなた	1	0	0	0	SUP-l00822			
+uid	SUP-040	二人称	お前	2	0	0	0	SUP-l00846			
+uid	SUP-042	二人称	キミ	2	0	0	0	SUP-l00888			
+uid	SUP-043	二人称	キミ	2	0	2	0	SUP-l00917		SUP-l00917	
+uid	SUP-045	二人称	キミ	1	0	1	0	SUP-l00949		SUP-l00949	
+uid	SUP-047	二人称	キミ	2	0	2	0	SUP-l00994		SUP-l00994	
+uid	SUP-048	二人称	キミ	1	0	1	0	SUP-l01022		SUP-l01022	
+uid	SUP-050	二人称	キミ	1	0	1	0	SUP-l01060		SUP-l01060	
+uid	SUP-068	二人称	キミ	1	0	1	0	SUP-l01447		SUP-l01447	
+uid	SUP-071	二人称	キミ	1	0	1	0	SUP-l01514		SUP-l01514	
+uid	SUP-083	二人称	キミ	1	0	1	0	SUP-l01769		SUP-l01769	
+uid	SUP-086	二人称	キミ	1	0	1	0	SUP-l01825		SUP-l01825	
+uid	SUP-088	二人称	キミ	1	0	1	0	SUP-l01874		SUP-l01874	
+uid	PID-008	二人称	キミ	2	0	2	0	PID-l00296		PID-l00296	
+uid	PID-014	二人称	キミ	2	0	2	0	PID-l00574		PID-l00574	
+uid	PID-020	二人称	あなた	1	0	1	0	PID-l00895		PID-l00895	
+uid	PID-021	二人称	キミ	1	0	1	0	PID-l00942		PID-l00942	
+uid	PID-023	二人称	キミ	1	0	1	0	PID-l01032		PID-l01032	
+uid	PID-024	二人称	キミ	1	0	0	0	PID-l01066			
+uid	PID-026	二人称	キミ	1	0	0	0	PID-l01146			
+uid	PID-027	二人称	キミ	1	0	1	0	PID-l01206		PID-l01206	
+uid	PID-028	二人称	キミ	1	0	1	0	PID-l01223		PID-l01223	
+uid	PID-034	二人称	キミ	1	0	1	0	PID-l01522		PID-l01522	
+uid	PID-037	二人称	キミ	1	0	0	0	PID-l01662			
+uid	PID-047	二人称	キミ	1	0	1	0	PID-l02090		PID-l02090	
+uid	PID-050	二人称	キミ	1	0	1	0	PID-l02202		PID-l02202	
+uid	EVT-001	二人称	キミ	1	0	1	0	EVT-l00034		EVT-l00034	
+uid	EVT-003	二人称	キミ	1	0	1	0	EVT-l00240		EVT-l00240	
+uid	EVT-004	二人称	キミ	1	0	1	0	EVT-l00261		EVT-l00261	
+uid	EVT-006	二人称	キミ	3	0	3	0	EVT-l00437		EVT-l00437	
+uid	EVT-007	二人称	キミ	2	0	2	0	EVT-l00495		EVT-l00495	
+uid	EVT-009	二人称	あなた	1	0	0	0	EVT-l00586			
+uid	EVT-010	二人称	キミ	4	0	4	0	EVT-l00689		EVT-l00689	
+uid	EVT-014	二人称	キミ	1	0	1	0	EVT-l01032		EVT-l01032	
+uid	EVT-015	二人称	キミ	1	0	1	0	EVT-l01108		EVT-l01108	
+uid	EVT-019	二人称	キミ	3	2	3	0	EVT-l01403	EVT-l01376	EVT-l01403	
+uid	EVT-021	二人称	キミ	1	0	1	0	EVT-l01521		EVT-l01521	
+uid	EVT-024	二人称	キミ	2	0	0	0	EVT-l01638			
+uid	EVT-029	二人称	キミ	4	0	0	0	EVT-l01962			
+uid	EVT-031	二人称	キミ	1	0	1	0	EVT-l02074		EVT-l02074	
+uid	EVT-032	二人称	キミ	3	0	0	0	EVT-l02126			
+uid	EVT-034	二人称	キミ	1	0	1	0	EVT-l02267		EVT-l02267	
+uid	EVT-035	二人称	キミ	0	2	0	0		EVT-l02345		
+uid	EVT-043	二人称	キミ	2	0	0	0	EVT-l02811			
+uid	MAIN-026	二人称	キミ	1	0	1	0	MAIN-l01845		MAIN-l01845	
