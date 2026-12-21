@@ -46,16 +46,16 @@ def parse(text, codes):
     return {c: d[c] for c in codes} if all(isinstance(d.get(c), str) and d[c].strip() for c in codes) else None
 
 
-def call(t, mat, rec, home, sid, prompt, limit):
+def call(t, mat, rec, home, sid, prompt, limit, system=SYSTEM):
     base = ['unshare', '-m', os.path.join(HERE, 'isolate.sh'), mat, rec, home]
     if t['cli'] == 'codex':
         opt = ['-m', t['model'], '-c', f'model_reasoning_effort={t["effort"]}', '-c', 'web_search=disabled',
                '-c', 'sandbox_mode=read-only', '--skip-git-repo-check', '--json', '-o', '/mnt/rec/last.txt']
         cmd = base + (['codex', 'exec', 'resume'] + opt + [sid, '-'] if sid else ['codex', 'exec'] + opt + ['-'])
-        text_in = prompt if sid else SYSTEM + '\n\n' + prompt
+        text_in = prompt if sid else system + '\n\n' + prompt
     else:
         cmd = base + ['claude', '-p', '--model', t['model'], '--effort', t['effort'], '--safe-mode',
-                      '--tools', 'Read,Grep,Glob', '--strict-mcp-config', '--system-prompt', SYSTEM,
+                      '--tools', 'Read,Grep,Glob', '--strict-mcp-config', '--system-prompt', system,
                       '--output-format', 'json'] + (['--resume', sid] if sid else [])
         text_in = prompt
     last = os.path.join(rec, 'sqlite', 'last.txt')
