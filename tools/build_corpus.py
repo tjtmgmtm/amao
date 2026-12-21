@@ -195,7 +195,7 @@ def read_sources():
     for prefix, files in SOURCES.items():
         offset = number = 0
         for file in files:
-            doc = Document(ROOT / 'primary' / file)
+            doc = Document(ROOT / 'sources' / 'primary' / file)
             ps = doc.paragraphs
             if len(ps) != len(doc.element.xpath('//w:p')):
                 raise ValueError(f'{file} 本文直下以外にも段落あり')
@@ -415,7 +415,7 @@ def readme(units, vis):
     yield ''
     yield f'{FACT}本文はすべて文書直下の段落。PRD のみ下表の順で7件を連結する。'
     yield ''
-    yield '| 接頭辞 | primary/ 内のファイル | 上位見出し・場面の形式 | ' + head
+    yield '| 接頭辞 | sources/primary/ 内のファイル | 上位見出し・場面の形式 | ' + head
     yield '|---|---|---|---:|---:|---:|---:|---:|---:|'
     formats = {
         'AFF': '太字の話見出し・幕間',
