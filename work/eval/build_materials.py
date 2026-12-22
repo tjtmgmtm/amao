@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """ブラインドテストで演者に渡す3種類の資料を作る（protocol.md 第2節）。
 
-使い方: build_materials.py OUTDIR
+使い方: build_materials.py OUTDIR [資料名,… [足す前の版のdir]]
+資料名は full・raw・profile・before（完成資料の、変更を加える前の版）。省略すると前の3つ。
 OUTDIR/<符号>/ に資料を置き、対応表 OUTDIR/key.json を作る。符号と塩は初回に乱数で決め、再実行しても変えない。
 対応表は採点が終わるまで開かない。画面には中身を出さず、ハッシュ値だけを出す。
 """
@@ -18,12 +19,12 @@ def write(p, s):
     open(p, 'w', encoding='utf-8', newline='\n').write(s)
 
 
-def full(d):
-    s = open(ROOT + '/output/有村麻央_ロールプレイ資料.md', encoding='utf-8').read()
+def full(d, src=ROOT + '/output'):
+    s = open(src + '/有村麻央_ロールプレイ資料.md', encoding='utf-8').read()
     assert s.startswith('# 有村麻央 ロールプレイ資料\n')
     write(d + '/資料.md', TITLE + s.split('\n', 1)[1])
-    shutil.copytree(ROOT + '/output/別冊1_行ID付き原文', d + '/別冊1_行ID付き原文')
-    shutil.copy(ROOT + '/output/別冊2_裁定全件表.md', d)
+    shutil.copytree(src + '/別冊1_行ID付き原文', d + '/別冊1_行ID付き原文')
+    shutil.copy(src + '/別冊2_裁定全件表.md', d)
 
 
 def raw(d):
@@ -47,13 +48,15 @@ def profile(d):
 def main():
     out = os.path.abspath(sys.argv[1])
     os.makedirs(out, exist_ok=True)
+    names = sys.argv[2].split(',') if len(sys.argv) > 2 else ['full', 'raw', 'profile']
+    make = dict(full=full, raw=raw, profile=profile, before=lambda d: full(d, os.path.abspath(sys.argv[3])))
     kp = out + '/key.json'
     if not os.path.exists(kp):
-        c = [f'm{x}' for x in secrets.SystemRandom().sample('ABCDEFGHJKLMNPQRSTUVWXYZ', 3)]
-        json.dump(dict(salt=secrets.token_hex(16), full=c[0], raw=c[1], profile=c[2]), open(kp, 'w'))
+        c = [f'm{x}' for x in secrets.SystemRandom().sample('ABCDEFGHJKLMNPQRSTUVWXYZ', len(names))]
+        json.dump(dict(salt=secrets.token_hex(16), **dict(zip(names, c))), open(kp, 'w'))
     k = json.load(open(kp))
-    for name, f in (('full', full), ('raw', raw), ('profile', profile)):
-        d = f'{out}/{k[name]}'
+    for name in names:
+        d, f = f'{out}/{k[name]}', make[name]
         if os.path.isdir(d):
             shutil.rmtree(d)                                   # 前回この場所に自分が作ったものだけを作り直す
         f(d)
