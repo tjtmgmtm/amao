@@ -170,7 +170,7 @@ def make_calib(cfg, out):
     for c, k in zip(allc, items):
         key[c] = dict(calib=k['id'])
         sc = dict(id=k['id'], world=k['world'], time=k['time'], partner=k['turn']['speaker'], premise=k['premise'],
-                  scored=ALWAYS, kinki=k['scene_kinki'], watch=[])
+                  scored=ALWAYS, kinki=[dict(x, id=f'{k["id"]}-X{i}') for i, x in enumerate(k['scene_kinki'], 1)], watch=[])
         blocks.append(dict(scene=sc, replies=[dict(code=c, turns=[dict(k['turn'], reply=clean(k['reply']))])]))
     for mode in ('score', 'kinki'):
         batches += [dict(mode=mode, blocks=g) for g in split(blocks, 12, cfg['seed'], 'calib', mode)]
