@@ -96,7 +96,7 @@ def make_room(cfg, out):
     s = open(here + '/protocol.md', encoding='utf-8').read()
     s = s[s.index('## 4. 評価基準と配点'):s.index('### 禁忌の判定')]
     s = '\n'.join(l for l in s.split('\n') if not l.startswith('- テスターには'))
-    s = '# 評価基準\n\n' + s.replace('## 4. 評価基準と配点（固定）', '## 採点', 1).rstrip() + WORLD
+    s = '# 評価基準\n\n' + s.replace('## 4. 評価基準と配点（固定）', '## 採点', 1).rstrip() + WORLD + cfg.get('room_note', '')
     os.makedirs(cfg['room'], exist_ok=True)
     open(cfg['room'] + '/評価基準.md', 'w', encoding='utf-8').write(s)
     for f in sorted(glob.glob(here + '/../corpus/text/*.md')):
