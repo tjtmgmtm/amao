@@ -42,7 +42,10 @@ def parse(text, codes):
     try:
         d = json.loads(text[i:j + 1], strict=False)
     except json.JSONDecodeError:
-        return None
+        try:                                                   # 最後の返事の閉じ引用符だけが抜けた場合は補う（言葉は変えない）
+            d = json.loads(re.sub(r'(?<!")\s*\}$', '"}', text[i:j + 1]), strict=False)
+        except json.JSONDecodeError:
+            return None
     return {c: d[c] for c in codes} if all(isinstance(d.get(c), str) and d[c].strip() for c in codes) else None
 
 
