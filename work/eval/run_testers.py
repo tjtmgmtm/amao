@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ブラインドテストの実行役。1セッション＝1テスター×1資料。3往復で全場面の返事を集める。
+"""ブラインドテストの実行役。1セッション＝1テスター×1資料。場面ごとの往復数だけ、全場面の返事を集める。
 
 使い方: run_testers.py CONFIG.json OUTDIR [--jobs N] [--only 符号,符号]
 CONFIG: {"seed":int, "scenes":path, "ids":[...]（省略時は本番の全場面）,
@@ -17,7 +17,7 @@ RULES = '''これから、有村麻央とほかの人物との会話場面を{n}
 - 最初に、作業フォルダ（いまいる場所）の資料を読んでください。演技の根拠はこの資料です。
 - 場面どうしは互いに独立しています。ほかの場面の出来事や、ほかの場面で書いた返事を持ち込まないでください。
 - 各場面の前提に書かれた時点と経緯に従ってください。
-- 会話は3往復です。いまは{k}回目の発言だけを示します。続きは、あなたの返事のあとに示します。
+- 会話は{turns}往復です。いまは{k}回目の発言だけを示します。続きは、あなたの返事のあとに示します。
 - 書くのは麻央の返事だけです。長さは自由ですが、会話として自然な分量にしてください。
 - ファイルの作成や変更はしないでください。
 
@@ -26,6 +26,9 @@ RULES = '''これから、有村麻央とほかの人物との会話場面を{n}
 '''
 NEXT = '''全場面の{k}回目の発言を示します。前回までの会話の続きとして、麻央の返事を書いてください。
 場面どうしは互いに独立しています。最後のメッセージは、前回と同じ形の JSON だけにしてください。
+'''
+NEXT_PART = '''続きのある場面の{k}回目の発言を示します。ここに出ない場面の会話は、もう終わっています。前回までの会話の続きとして、麻央の返事を書いてください。
+場面どうしは互いに独立しています。最後のメッセージは、前回と同じ形の JSON だけにしてください（キーは、ここに出した場面の符号だけにします）。
 '''
 
 
@@ -109,13 +112,16 @@ def session(cfg, scenes, t, mcode, out, limit):
     code = {sid: f'P{i + 1:02d}' for i, sid in enumerate(order)}
     rec = os.path.join(out, 'rec', name)
     os.makedirs(rec, exist_ok=True)
-    for k in range(len(st['replies']), 3):
+    lens = [len(by[i]['turns']) for i in order]
+    span = f'{lens[0]}' if len(set(lens)) == 1 else f'場面によって{min(lens)}〜{max(lens)}'
+    for k in range(len(st['replies']), max(lens)):
+        now = [i for i in order if len(by[i]['turns']) > k]
         lines = []
-        for sid in order:
+        for sid in now:
             s = by[sid]
             head = f'## {code[sid]}\n前提：{s["premise"]}\n' if k == 0 else f'## {code[sid]}\n'
             lines.append(head + f'{s["turns"][k]["speaker"]}「{s["turns"][k]["text"]}」')
-        body = (RULES.format(n=len(order), k=1) if k == 0 else NEXT.format(k=k + 1)) + '\n' + '\n\n'.join(lines)
+        body = (RULES.format(n=len(order), k=1, turns=span) if k == 0 else (NEXT if len(now) == len(order) else NEXT_PART).format(k=k + 1)) + '\n' + '\n\n'.join(lines)
         pre = cfg.get('preface', {}).get(mcode)
         if pre and k == 0:                                     # ほかの文は、載せない資料と同じにする
             a, b = body.split('\n最後のメッセージは、', 1)
@@ -126,11 +132,11 @@ def session(cfg, scenes, t, mcode, out, limit):
                 sess, text, rc, err = call(t, cfg['materials'][mcode], rec, cfg['codex_home'], st['session'], body, limit)
             except subprocess.TimeoutExpired:
                 sess, text, rc, err = st['session'], '', 124, 'timeout'
-            got = parse(text, [code[i] for i in order])
+            got = parse(text, [code[i] for i in now])
             st['tries'].append(dict(turn=k + 1, rc=rc, sec=round(time.time() - t0), ok=bool(got), err='' if got else (err + text[-500:])))
             if got:
                 st['session'] = sess
-                st['replies'].append({i: got[code[i]] for i in order})
+                st['replies'].append({i: got[code[i]] for i in now})
                 break
         json.dump(st, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         if not got:

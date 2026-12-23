@@ -132,17 +132,21 @@ def split(items, size, *key):
 def make_batches(cfg, out):
     scenes = {s['id']: s for s in load(cfg['scenes'])}
     pool = []
-    for f in sorted(glob.glob(cfg['replies'] + '/t*-*.json')):
-        d = load(f)
-        assert d.get('done'), f'{f} は未完了'
-        for sid in d['replies'][0]:
-            pool.append((sid, d['tester'], d['material'], [clean(r[sid]) for r in d['replies']]))
+    dirs = cfg['replies'] if isinstance(cfg['replies'], list) else [cfg['replies']]    # 複数あれば、くり返しの試行
+    for n, base in enumerate(dirs, 1):
+        for f in sorted(glob.glob(base + '/t*-*.json')):
+            d = load(f)
+            assert d.get('done'), f'{f} は未完了'
+            for sid in d['replies'][0]:
+                pool.append((sid, d['tester'], d['material'] if len(dirs) == 1 else (d['material'], n),
+                             [clean(r[sid]) for r in d['replies'] if sid in r]))
     dup = rng(cfg['seed'], 'dup').sample(pool, round(len(pool) * 0.1))
     allc, key, batches = codes(cfg['seed'], len(pool) + len(dup)), {}, []
     seq = [(x, False) for x in pool] + [(x, True) for x in dup]
     by = defaultdict(list)
     for c, ((sid, t, m, reps), isdup) in zip(allc, seq):
-        key[c] = dict(scene=sid, tester=t, material=m, dup=isdup)
+        m, n = m if isinstance(m, tuple) else (m, 1)
+        key[c] = dict(scene=sid, tester=t, material=m, dup=isdup, **({'rep': n} if len(dirs) > 1 else {}))
         s = scenes[sid]
         by[sid].append(dict(code=c, turns=[dict(speaker=q['speaker'], text=q['text'], reply=r) for q, r in zip(s['turns'], reps)]))
     for sid in sorted(by):
@@ -150,11 +154,12 @@ def make_batches(cfg, out):
             reps = [r for r in by[sid] if mode == 'score' or not key[r['code']]['dup']]
             groups = split(reps, cfg['per_batch'], cfg['seed'], mode, sid)
             if mode == 'score' and len(groups) > 1:            # 二度採点する回答は、元と別の束に入れる
-                where = {(key[r['code']]['tester'], key[r['code']]['material']): i for i, g in enumerate(groups)
+                who = lambda c: (key[c]['tester'], key[c]['material'], key[c].get('rep'))
+                where = {who(r['code']): i for i, g in enumerate(groups)
                          for r in g if not key[r['code']]['dup']}
                 for i, g in enumerate(groups):
                     for r in [r for r in g if key[r['code']]['dup']]:
-                        if where[key[r['code']]['tester'], key[r['code']]['material']] == i:
+                        if where[who(r['code'])] == i:
                             g.remove(r), groups[(i + 1) % len(groups)].append(r)
                 for i, g in enumerate(groups):
                     rng(cfg['seed'], 'mix', sid, i).shuffle(g)
