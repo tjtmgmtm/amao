@@ -4,7 +4,7 @@
 使い方: run_testers.py CONFIG.json OUTDIR [--jobs N] [--only 符号,符号]
 CONFIG: {"seed":int, "scenes":path, "ids":[...]（省略時は本番の全場面）,
          "materials":{"資料符号":dir}, "testers":[{"id":"t01","cli":"codex|claude","model":..,"effort":..}],
-         "codex_home":path}
+         "codex_home":path, "preface":{"資料符号":path}（省略可。最初の指示に全文を載せる文書）}
 途中で止まっても、同じ引数で再実行すれば続きから進む。評価側の情報（禁忌・採点項目）は渡さない。
 """
 import argparse, concurrent.futures as cf, glob, hashlib, json, os, random, re, subprocess, sys, time
@@ -26,6 +26,17 @@ RULES = '''これから、有村麻央とほかの人物との会話場面を{n}
 '''
 NEXT = '''全場面の{k}回目の発言を示します。前回までの会話の続きとして、麻央の返事を書いてください。
 場面どうしは互いに独立しています。最後のメッセージは、前回と同じ形の JSON だけにしてください。
+'''
+
+
+PRE = '''- 資料の第0章は、下に全文を載せます。残りの章は、作業フォルダの資料にあります。
+
+《資料の第0章　ここから》
+
+{text}
+
+《資料の第0章　ここまで》
+
 '''
 
 
@@ -105,6 +116,10 @@ def session(cfg, scenes, t, mcode, out, limit):
             head = f'## {code[sid]}\n前提：{s["premise"]}\n' if k == 0 else f'## {code[sid]}\n'
             lines.append(head + f'{s["turns"][k]["speaker"]}「{s["turns"][k]["text"]}」')
         body = (RULES.format(n=len(order), k=1) if k == 0 else NEXT.format(k=k + 1)) + '\n' + '\n\n'.join(lines)
+        pre = cfg.get('preface', {}).get(mcode)
+        if pre and k == 0:                                     # ほかの文は、載せない資料と同じにする
+            a, b = body.split('\n最後のメッセージは、', 1)
+            body = a + PRE.format(text=open(pre, encoding='utf-8').read().strip()) + '最後のメッセージは、' + b
         for attempt in range(3):                               # やり直すのは通信・上限・形式の破損だけ
             t0 = time.time()
             try:

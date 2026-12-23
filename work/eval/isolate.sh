@@ -10,7 +10,7 @@ mkdir -p "$REC/sqlite"; mount --bind "$REC/sqlite" /mnt/rec; : > "$REC/empty"
 for f in "$CH"/*.sqlite*; do [ -f "$f" ] && mount --bind "$REC/empty" "$f"; done
 for d in "$CH/log" "$CH/shell_snapshots" "$CH/tmp"; do [ -d "$d" ] && mount -t tmpfs tmpfs "$d"; done
 export CODEX_HOME="$CH" CODEX_SQLITE_HOME=/mnt/rec
-for d in /root/.codex /root/.codex-acct1; do [ "$d" = "$CH" ] || mount -t tmpfs tmpfs "$d"; done
+for d in /root/.codex /root/.codex-acct*; do [ "$d" = "$CH" ] || mount -t tmpfs tmpfs "$d"; done
 [ -d /root/.claude/projects ] && mount --bind "$REC/claude-projects" /root/.claude/projects
 mount -t tmpfs tmpfs /home/user
 mount -t tmpfs tmpfs /tmp/claude-0
